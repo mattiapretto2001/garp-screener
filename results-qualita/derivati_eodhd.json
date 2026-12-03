@@ -1,6 +1,6 @@
 {
 "nota": "Solo valori derivati dai bilanci EODHD (esiti sì/no, anni sopra soglia, data dell'ultimo bilancio annuale): nessun importo.",
-"aggiornato": "2026-12-02",
+"aggiornato": "2026-12-03",
 "titoli": {
 "0001.HK": {
 "esito": "ok",
@@ -41,7 +41,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "0027.HK"
 },
 "0175.HK": {
@@ -62,7 +62,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "0175.HK"
 },
 "0288.HK": {
@@ -146,7 +146,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "0388.HK"
 },
 "0669.HK": {
@@ -272,7 +272,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "1177.HK"
 },
 "1928.HK": {
@@ -503,7 +503,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "9992.HK"
 },
 "9999.HK": {
@@ -650,7 +650,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "ABBV.US"
 },
 "ABEV": {
@@ -671,7 +671,7 @@
 "q1_bilanci": true,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ABEV.US"
 },
 "ABNB": {
@@ -881,7 +881,7 @@
 "q1_bilanci": false,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ADI.US"
 },
 "ADP": {
@@ -1154,7 +1154,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "AKAM.US"
 },
 "AKER.OL": {
@@ -1175,7 +1175,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "AKER.OL"
 },
 "ALAB": {
@@ -1301,7 +1301,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-24",
+"data": "2026-12-03",
 "codice_eodhd": "ALH.US"
 },
 "ALK-B.CO": {
@@ -1343,7 +1343,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ALKS.US"
 },
 "ALLE": {
@@ -1427,7 +1427,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ALV.US"
 },
 "AM.PA": {
@@ -1784,7 +1784,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "APPF.US"
 },
 "ARGX": {
@@ -1826,7 +1826,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "ARM.US"
 },
 "ARWR": {
@@ -1847,7 +1847,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ARWR.US"
 },
 "ARXS": {
@@ -1952,7 +1952,7 @@
 "q1_bilanci": true,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "ASML.AS"
 },
 "ASND": {
@@ -1994,7 +1994,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-24",
+"data": "2026-12-03",
 "codice_eodhd": "ASR.US"
 },
 "ASSA-B.ST": {
@@ -2015,7 +2015,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ASSA-B.ST"
 },
 "ASX": {
@@ -2036,7 +2036,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ASX.US"
 },
 "ATAT": {
@@ -2078,7 +2078,7 @@
 "q1_bilanci": true,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ATCO-A.ST"
 },
 "ATI": {
@@ -2162,7 +2162,7 @@
 "q1_bilanci": true,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "AVGO.US"
 },
 "AVOL.SW": {
@@ -2246,7 +2246,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "AXFO.ST"
 },
 "AXON": {
@@ -2288,7 +2288,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "AXP.US"
 },
 "AXSM": {
@@ -2332,6 +2332,27 @@
 "azioni_oltre_25_1a": false,
 "data": "2026-12-02",
 "codice_eodhd": "AYI.US"
+},
+"AZN": {
+"esito": "ok",
+"ultimo_anno_fiscale": "2025-12-31",
+"storico_5_anni": true,
+"crescita_ricavi_ok": true,
+"anni_in_calo": 0,
+"anni_in_calo_ok": true,
+"debito_basso": true,
+"cassa_netta": false,
+"anni_roe_15": 3,
+"roe_stabile": false,
+"anni_margine_20": 1,
+"margini_alti": false,
+"margine_non_in_calo": true,
+"margine_lordo_stabile": true,
+"q1_bilanci": false,
+"q2_bilanci": false,
+"azioni_oltre_25_1a": false,
+"data": "2026-12-03",
+"codice_eodhd": "AZN.US"
 },
 "AZN.L": {
 "esito": "ok",
@@ -2393,7 +2414,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BA.LSE"
 },
 "BAB.L": {
@@ -2456,7 +2477,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BATS.LSE"
 },
 "BAYN.DE": {
@@ -2561,7 +2582,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "BBY.LSE"
 },
 "BCO": {
@@ -2624,7 +2645,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BEAN.SW"
 },
 "BEI.DE": {
@@ -2666,7 +2687,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BESI.AS"
 },
 "BETA": {
@@ -2708,7 +2729,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BF-A.US"
 },
 "BIIB": {
@@ -2729,7 +2750,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BIIB.US"
 },
 "BILL": {
@@ -2813,7 +2834,7 @@
 "q1_bilanci": false,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BIRK.US"
 },
 "BJ": {
@@ -2975,7 +2996,7 @@
 "crescita_ricavi_ok": false,
 "anni_in_calo": 2,
 "anni_in_calo_ok": false,
-"debito_basso": true,
+"debito_basso": false,
 "cassa_netta": false,
 "anni_roe_15": 5,
 "roe_stabile": true,
@@ -2986,7 +3007,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BNZL.LSE"
 },
 "BOX": {
@@ -3007,7 +3028,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BOX.US"
 },
 "BR": {
@@ -3049,7 +3070,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BRBY.LSE"
 },
 "BROS": {
@@ -3175,7 +3196,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BTSG.US"
 },
 "BUD": {
@@ -3217,7 +3238,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BURL.US"
 },
 "BVI.PA": {
@@ -3238,7 +3259,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BVI.PA"
 },
 "BWXT": {
@@ -3259,7 +3280,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BWXT.US"
 },
 "BYD": {
@@ -3280,7 +3301,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "BYD.US"
 },
 "BZ": {
@@ -3427,7 +3448,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-19",
+"data": "2026-12-03",
 "codice_eodhd": "CARL-B.CO"
 },
 "CART": {
@@ -3511,7 +3532,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CBOE.US"
 },
 "CCC.L": {
@@ -3532,7 +3553,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CCC.LSE"
 },
 "CCEP.L": {
@@ -3658,7 +3679,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CDNS.US"
 },
 "CDW": {
@@ -3742,7 +3763,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CGNX.US"
 },
 "CHD": {
@@ -3868,7 +3889,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "CHRW.US"
 },
 "CHTR": {
@@ -3889,7 +3910,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CHTR.US"
 },
 "CHWY": {
@@ -3931,7 +3952,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CHYM.US"
 },
 "CI": {
@@ -3994,7 +4015,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CL.US"
 },
 "CLH": {
@@ -4078,7 +4099,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "CMCSA.US"
 },
 "CME": {
@@ -4099,7 +4120,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CME.US"
 },
 "CMG": {
@@ -4267,7 +4288,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CON.US"
 },
 "CON.DE": {
@@ -4372,7 +4393,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "COST.US"
 },
 "CP": {
@@ -4519,7 +4540,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CRDO.US"
 },
 "CRM": {
@@ -4582,7 +4603,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CRS.US"
 },
 "CRUS": {
@@ -4603,7 +4624,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CRUS.US"
 },
 "CRWD": {
@@ -4750,7 +4771,7 @@
 "q1_bilanci": true,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CTAS.US"
 },
 "CTEC.L": {
@@ -4813,7 +4834,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-24",
+"data": "2026-12-03",
 "codice_eodhd": "CVCO.US"
 },
 "CVLT": {
@@ -4876,7 +4897,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CW.US"
 },
 "DAL": {
@@ -4918,7 +4939,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-24",
+"data": "2026-12-03",
 "codice_eodhd": "DAR.US"
 },
 "DASH": {
@@ -5002,7 +5023,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DCI.US"
 },
 "DDOG": {
@@ -5049,7 +5070,7 @@
 },
 "DE": {
 "esito": "ok",
-"ultimo_anno_fiscale": "2025-10-31",
+"ultimo_anno_fiscale": "2026-10-31",
 "storico_5_anni": true,
 "crescita_ricavi_ok": false,
 "anni_in_calo": 2,
@@ -5065,7 +5086,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DE.US"
 },
 "DEC.PA": {
@@ -5107,7 +5128,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DECK.US"
 },
 "DEMANT.CO": {
@@ -5131,6 +5152,27 @@
 "data": "2026-12-02",
 "codice_eodhd": "DEMANT.CO"
 },
+"DEO": {
+"esito": "ok",
+"ultimo_anno_fiscale": "2026-06-30",
+"storico_5_anni": true,
+"crescita_ricavi_ok": true,
+"anni_in_calo": 3,
+"anni_in_calo_ok": false,
+"debito_basso": false,
+"cassa_netta": false,
+"anni_roe_15": 5,
+"roe_stabile": true,
+"anni_margine_20": 5,
+"margini_alti": true,
+"margine_non_in_calo": true,
+"margine_lordo_stabile": true,
+"q1_bilanci": false,
+"q2_bilanci": false,
+"azioni_oltre_25_1a": false,
+"data": "2026-12-03",
+"codice_eodhd": "DEO.US"
+},
 "DG": {
 "esito": "ok",
 "ultimo_anno_fiscale": "2026-01-31",
@@ -5149,7 +5191,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DG.US"
 },
 "DG.PA": {
@@ -5233,7 +5275,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DHL.XETRA"
 },
 "DHR": {
@@ -5296,7 +5338,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DKNG.US"
 },
 "DKS": {
@@ -5401,7 +5443,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DOCN.US"
 },
 "DOCS": {
@@ -5422,7 +5464,7 @@
 "q1_bilanci": true,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DOCS.US"
 },
 "DOCU": {
@@ -5485,7 +5527,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DPLM.LSE"
 },
 "DRI": {
@@ -5548,7 +5590,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DSY.PA"
 },
 "DT": {
@@ -5653,7 +5695,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "DXCM.US"
 },
 "DY": {
@@ -5716,7 +5758,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "EBAY.US"
 },
 "ECHO": {
@@ -5737,7 +5779,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ECHO.US"
 },
 "EDU": {
@@ -5926,7 +5968,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "EME.US"
 },
 "EMMN.SW": {
@@ -6183,7 +6225,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ETN.US"
 },
 "ETSY": {
@@ -6204,7 +6246,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ETSY.US"
 },
 "EVD.DE": {
@@ -6246,7 +6288,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "EVO.ST"
 },
 "EW": {
@@ -6330,7 +6372,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "EXLS.US"
 },
 "EXPD": {
@@ -6414,7 +6456,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "FAST.US"
 },
 "FCC.MC": {
@@ -6456,7 +6498,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "FCFS.US"
 },
 "FCN": {
@@ -6540,7 +6582,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "FER.MC"
 },
 "FFIV": {
@@ -6729,7 +6771,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "FLEX.US"
 },
 "FN": {
@@ -6960,7 +7002,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "FTDR.US"
 },
 "FTNT": {
@@ -7023,7 +7065,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "G.US"
 },
 "G1A.DE": {
@@ -7044,7 +7086,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "G1A.XETRA"
 },
 "G24.DE": {
@@ -7191,7 +7233,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "GDDY.US"
 },
 "GE": {
@@ -7422,7 +7464,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "GKOS.US"
 },
 "GLBE": {
@@ -7527,7 +7569,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "GMED.US"
 },
 "GOOG": {
@@ -7758,7 +7800,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "HAE.US"
 },
 "HAFN": {
@@ -7821,7 +7863,7 @@
 "q1_bilanci": true,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "HALO.US"
 },
 "HAS": {
@@ -7842,7 +7884,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "HAS.US"
 },
 "HD": {
@@ -7863,7 +7905,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "HD.US"
 },
 "HEI": {
@@ -7968,7 +8010,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-19",
+"data": "2026-12-03",
 "codice_eodhd": "HLMA.LSE"
 },
 "HLN.L": {
@@ -8115,7 +8157,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "HON.US"
 },
 "HOT.DE": {
@@ -8157,7 +8199,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "HPE.US"
 },
 "HPQ": {
@@ -8283,7 +8325,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "HTHT.US"
 },
 "HUBB": {
@@ -8388,7 +8430,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "IBM.US"
 },
 "IBP": {
@@ -8538,6 +8580,27 @@
 "data": "2026-11-28",
 "codice_eodhd": "IESC.US"
 },
+"IHG": {
+"esito": "ok",
+"ultimo_anno_fiscale": "2025-12-31",
+"storico_5_anni": false,
+"crescita_ricavi_ok": true,
+"anni_in_calo": 1,
+"anni_in_calo_ok": true,
+"debito_basso": false,
+"cassa_netta": false,
+"anni_roe_15": 0,
+"roe_stabile": false,
+"anni_margine_20": 3,
+"margini_alti": false,
+"margine_non_in_calo": true,
+"margine_lordo_stabile": true,
+"q1_bilanci": false,
+"q2_bilanci": false,
+"azioni_oltre_25_1a": false,
+"data": "2026-12-03",
+"codice_eodhd": "IHG.US"
+},
 "IHG.L": {
 "esito": "ok",
 "ultimo_anno_fiscale": "2025-12-31",
@@ -8619,7 +8682,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "IMI.LSE"
 },
 "INCY": {
@@ -8703,7 +8766,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "INSM.US"
 },
 "INTU": {
@@ -8766,7 +8829,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "IOT.US"
 },
 "IPN.PA": {
@@ -8850,7 +8913,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ISRG.US"
 },
 "ISS.CO": {
@@ -8913,7 +8976,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-21",
+"data": "2026-12-03",
 "codice_eodhd": "ITRK.LSE"
 },
 "ITW": {
@@ -9018,7 +9081,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "JBHT.US"
 },
 "JBL": {
@@ -9060,7 +9123,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "JCI.US"
 },
 "JD.L": {
@@ -9270,7 +9333,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "KESKOB.HE"
 },
 "KEYS": {
@@ -9354,7 +9417,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "KNEBV.HE"
 },
 "KNIN.SW": {
@@ -9459,7 +9522,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "KOG.OL"
 },
 "KPN.AS": {
@@ -9606,7 +9669,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "KYGA.LSE"
 },
 "LATO-B.ST": {
@@ -9669,7 +9732,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "LECO.US"
 },
 "LEVI": {
@@ -9711,7 +9774,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "LGND.US"
 },
 "LIFCO-B.ST": {
@@ -9774,7 +9837,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "LISP.SW"
 },
 "LIVN": {
@@ -9816,7 +9879,7 @@
 "q1_bilanci": true,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "LLY.US"
 },
 "LMT": {
@@ -9858,7 +9921,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "LNTH.US"
 },
 "LOAR": {
@@ -9879,7 +9942,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "LOAR.US"
 },
 "LOG.MC": {
@@ -9900,7 +9963,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "LOG.MC"
 },
 "LOGI": {
@@ -10047,7 +10110,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "LSCC.US"
 },
 "LSEG.L": {
@@ -10425,7 +10488,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "MCO.US"
 },
 "MDB": {
@@ -10467,7 +10530,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": true,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "MDGL.US"
 },
 "MDLZ": {
@@ -10488,7 +10551,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "MDLZ.US"
 },
 "MDT": {
@@ -10509,7 +10572,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "MDT.US"
 },
 "MEDP": {
@@ -10551,7 +10614,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "MELI.US"
 },
 "META": {
@@ -10761,8 +10824,29 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "MMM.US"
+},
+"MMYT": {
+"esito": "ok",
+"ultimo_anno_fiscale": "2026-03-31",
+"storico_5_anni": false,
+"crescita_ricavi_ok": true,
+"anni_in_calo": 0,
+"anni_in_calo_ok": true,
+"debito_basso": false,
+"cassa_netta": false,
+"anni_roe_15": 1,
+"roe_stabile": false,
+"anni_margine_20": 0,
+"margini_alti": false,
+"margine_non_in_calo": true,
+"margine_lordo_stabile": false,
+"q1_bilanci": false,
+"q2_bilanci": false,
+"azioni_oltre_25_1a": false,
+"data": "2026-12-03",
+"codice_eodhd": "MMYT.US"
 },
 "MNST": {
 "esito": "ok",
@@ -10992,7 +11076,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "MSCI.US"
 },
 "MSFT": {
@@ -11370,7 +11454,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "NDA.XETRA"
 },
 "NDAQ": {
@@ -11811,7 +11895,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "NVR.US"
 },
 "NVS": {
@@ -11979,7 +12063,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "NYT.US"
 },
 "OCTV": {
@@ -12042,7 +12126,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "OKTA.US"
 },
 "OMAB": {
@@ -12084,7 +12168,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "OMF.US"
 },
 "ONC": {
@@ -12105,7 +12189,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ONC.US"
 },
 "ONON": {
@@ -12336,7 +12420,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "PACS.US"
 },
 "PAG": {
@@ -12399,7 +12483,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "PATH.US"
 },
 "PAYC": {
@@ -12567,7 +12651,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "PEN.US"
 },
 "PEP": {
@@ -12672,7 +12756,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "PI.US"
 },
 "PINS": {
@@ -12840,7 +12924,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "PODD.US"
 },
 "POOL": {
@@ -13034,7 +13118,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "PUIG.MC"
 },
 "PWR": {
@@ -13181,7 +13265,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "R.US"
 },
 "RAA.DE": {
@@ -13370,7 +13454,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "REN.AS"
 },
 "RGEN": {
@@ -13433,7 +13517,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "RI.PA"
 },
 "RKT.L": {
@@ -13627,7 +13711,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ROK.US"
 },
 "ROL": {
@@ -13648,7 +13732,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ROL.US"
 },
 "ROP": {
@@ -13669,7 +13753,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ROP.US"
 },
 "ROP.SW": {
@@ -13690,7 +13774,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ROP.SW"
 },
 "ROR.L": {
@@ -13753,7 +13837,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "RPRX.US"
 },
 "RR.L": {
@@ -13837,7 +13921,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "RSG.US"
 },
 "RVTY": {
@@ -13900,7 +13984,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "RYTM.US"
 },
 "S": {
@@ -14047,7 +14131,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "SAN.PA"
 },
 "SAND.ST": {
@@ -14131,7 +14215,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "SAP.XETRA"
 },
 "SCHP.SW": {
@@ -14425,7 +14509,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-24",
+"data": "2026-12-03",
 "codice_eodhd": "SIMO.US"
 },
 "SITM": {
@@ -14467,7 +14551,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "SKHY.US"
 },
 "SKM": {
@@ -14551,7 +14635,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "SMTC.US"
 },
 "SN": {
@@ -14635,7 +14719,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "SNAP.US"
 },
 "SNDK": {
@@ -14658,6 +14742,27 @@
 "azioni_oltre_25_1a": false,
 "data": "2026-11-28",
 "codice_eodhd": "SNDK.US"
+},
+"SNN": {
+"esito": "ok",
+"ultimo_anno_fiscale": "2025-12-31",
+"storico_5_anni": true,
+"crescita_ricavi_ok": false,
+"anni_in_calo": 0,
+"anni_in_calo_ok": true,
+"debito_basso": false,
+"cassa_netta": false,
+"anni_roe_15": 0,
+"roe_stabile": false,
+"anni_margine_20": 0,
+"margini_alti": false,
+"margine_non_in_calo": true,
+"margine_lordo_stabile": false,
+"q1_bilanci": false,
+"q2_bilanci": false,
+"azioni_oltre_25_1a": false,
+"data": "2026-12-03",
+"codice_eodhd": "SNN.US"
 },
 "SNOW": {
 "esito": "ok",
@@ -14698,7 +14803,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "SNPS.US"
 },
 "SOBI.ST": {
@@ -14761,7 +14866,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "SOLV.US"
 },
 "SONY": {
@@ -14803,7 +14908,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "SOON.SW"
 },
 "SPCX": {
@@ -14824,7 +14929,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": null,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "SPCX.US"
 },
 "SPG.DE": {
@@ -15039,7 +15144,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "STRL.US"
 },
 "STX": {
@@ -15186,7 +15291,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "SYF.US"
 },
 "SYK": {
@@ -15333,7 +15438,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "TDG.US"
 },
 "TEAM": {
@@ -15564,7 +15669,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "TGT.US"
 },
 "TGTX": {
@@ -15606,7 +15711,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "THC.US"
 },
 "TIGO": {
@@ -15627,7 +15732,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "TIGO.US"
 },
 "TIMB": {
@@ -15963,7 +16068,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "TT.US"
 },
 "TTAN": {
@@ -16026,7 +16131,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "TTD.US"
 },
 "TTEK": {
@@ -16047,7 +16152,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "TTEK.US"
 },
 "TTWO": {
@@ -16236,7 +16341,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "UCB.BR"
 },
 "UHR.SW": {
@@ -16320,7 +16425,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ULS.US"
 },
 "ULTA": {
@@ -16383,7 +16488,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "UMC.US"
 },
 "UNA.AS": {
@@ -16425,7 +16530,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "UNH.US"
 },
 "UNP": {
@@ -16488,7 +16593,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "URBN.US"
 },
 "URI": {
@@ -16551,7 +16656,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "UTHR.US"
 },
 "V": {
@@ -16572,7 +16677,7 @@
 "q1_bilanci": true,
 "q2_bilanci": true,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "V.US"
 },
 "VACN.SW": {
@@ -16698,7 +16803,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "VICR.US"
 },
 "VIK": {
@@ -16719,7 +16824,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "VIK.US"
 },
 "VIPS": {
@@ -16761,7 +16866,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "VLTO.US"
 },
 "VMI": {
@@ -16782,7 +16887,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "VMI.US"
 },
 "VNT": {
@@ -16887,7 +16992,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "VRSN.US"
 },
 "VRT": {
@@ -17034,7 +17139,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": true,
-"data": "2026-11-24",
+"data": "2026-12-03",
 "codice_eodhd": "WAT.US"
 },
 "WAY": {
@@ -17076,7 +17181,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "WCC.US"
 },
 "WDAY": {
@@ -17202,7 +17307,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "WKL.AS"
 },
 "WM": {
@@ -17454,7 +17559,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "WWD.US"
 },
 "WYNN": {
@@ -17475,7 +17580,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "WYNN.US"
 },
 "XPO": {
@@ -17496,7 +17601,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "XPO.US"
 },
 "YMM": {
@@ -17517,7 +17622,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-28",
+"data": "2026-12-03",
 "codice_eodhd": "YMM.US"
 },
 "YOU": {
@@ -17538,7 +17643,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "YOU.US"
 },
 "YPSN.SW": {
@@ -17559,7 +17664,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "YPSN.SW"
 },
 "YUMC": {
@@ -17622,7 +17727,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "ZBRA.US"
 },
 "ZEG.L": {
