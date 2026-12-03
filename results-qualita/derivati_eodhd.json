@@ -2732,6 +2732,27 @@
 "data": "2026-12-03",
 "codice_eodhd": "BF-A.US"
 },
+"BF-B": {
+"esito": "ok",
+"ultimo_anno_fiscale": "2026-04-30",
+"storico_5_anni": true,
+"crescita_ricavi_ok": false,
+"anni_in_calo": 3,
+"anni_in_calo_ok": false,
+"debito_basso": true,
+"cassa_netta": false,
+"anni_roe_15": 5,
+"roe_stabile": true,
+"anni_margine_20": 5,
+"margini_alti": true,
+"margine_non_in_calo": true,
+"margine_lordo_stabile": true,
+"q1_bilanci": false,
+"q2_bilanci": false,
+"azioni_oltre_25_1a": false,
+"data": "2026-12-03",
+"codice_eodhd": "BF-B.US"
+},
 "BIIB": {
 "esito": "ok",
 "ultimo_anno_fiscale": "2025-12-31",
@@ -4477,7 +4498,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "CPG.LSE"
 },
 "CPRT": {
@@ -6435,7 +6456,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-26",
+"data": "2026-12-03",
 "codice_eodhd": "EXPN.LSE"
 },
 "FAST": {
@@ -6477,7 +6498,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-19",
+"data": "2026-12-03",
 "codice_eodhd": "FCC.MC"
 },
 "FCFS": {
@@ -10700,6 +10721,27 @@
 "azioni_oltre_25_1a": false,
 "data": "2026-11-28",
 "codice_eodhd": "MIRM.US"
+},
+"MKC": {
+"esito": "ok",
+"ultimo_anno_fiscale": "2025-11-30",
+"storico_5_anni": true,
+"crescita_ricavi_ok": false,
+"anni_in_calo": 0,
+"anni_in_calo_ok": true,
+"debito_basso": false,
+"cassa_netta": false,
+"anni_roe_15": 1,
+"roe_stabile": false,
+"anni_margine_20": 0,
+"margini_alti": false,
+"margine_non_in_calo": true,
+"margine_lordo_stabile": true,
+"q1_bilanci": false,
+"q2_bilanci": false,
+"azioni_oltre_25_1a": false,
+"data": "2026-12-03",
+"codice_eodhd": "MKC.US"
 },
 "MKC-V": {
 "esito": "ok",
