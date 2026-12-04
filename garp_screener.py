@@ -396,14 +396,31 @@ def _us_full_listing():
     (warrant, preferred, unit)."""
     tickers = []
     sources = [
-        ("https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt", "Symbol", "ETF", "Test Issue"),
-        ("https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt", "ACT Symbol", "ETF", "Test Issue"),
+        # dal 03/12/2026 l'https risponde con una pagina anti-bot (Incapsula): si usa l'FTP ufficiale
+        ("ftp://ftp.nasdaqtrader.com/SymbolDirectory/nasdaqlisted.txt", "Symbol", "ETF", "Test Issue"),
+        ("ftp://ftp.nasdaqtrader.com/SymbolDirectory/otherlisted.txt", "ACT Symbol", "ETF", "Test Issue"),
     ]
     for url, sym_col, etf_col, test_col in sources:
         try:
-            resp = requests.get(url, headers=UA_HEADERS, timeout=30)
-            resp.raise_for_status()
-            lines = resp.text.splitlines()
+            # 3 tentativi: il 03/12/2026 un solo errore di rete ha tolto ~6.400
+            # titoli USA dall'universo (3.524 invece di ~9.970)
+            resp = None
+            for tentativo in range(3):
+                try:
+                    import urllib.request
+                    with urllib.request.urlopen(url, timeout=60) as r:
+                        testo = r.read().decode("latin-1")
+                    if "|" not in testo.splitlines()[0]:
+                        raise RuntimeError("risposta non in formato elenco")
+                    resp = testo
+                    break
+                except Exception as e:
+                    print(f"[WARN] US listing {url} tentativo {tentativo + 1}: {e}", file=sys.stderr)
+                    resp = None
+                    time.sleep(20 * (tentativo + 1))
+            if resp is None:
+                raise RuntimeError("nessun tentativo riuscito")
+            lines = resp.splitlines()
             header = lines[0].split("|")
             idx_sym = header.index(sym_col)
             idx_etf = header.index(etf_col) if etf_col in header else None
@@ -423,7 +440,27 @@ def _us_full_listing():
                 tickers.append(sym.replace(".", "-"))
         except Exception as e:
             print(f"[WARN] US listing {url}: {e}", file=sys.stderr)
+    if len(tickers) < 3000:
+        riserva = _us_from_snapshot()
+        if riserva:
+            print(f"[WARN] US listing incompleto ({len(tickers)}): uso la fotografia "
+                  f"settimanale ({len(riserva)} titoli)", file=sys.stderr)
+            tickers = sorted(set(tickers) | set(riserva))
     return tickers
+
+
+def _us_from_snapshot():
+    """Riserva: i titoli 'USA (altre quotate)' dell'ultima fotografia settimanale."""
+    import glob
+    files = sorted(glob.glob(os.path.join("snapshots", "universo", "*.csv.gz")))
+    if not files:
+        return []
+    try:
+        df = pd.read_csv(files[-1], usecols=["ticker", "index"])
+        return df.loc[df["index"] == "USA (altre quotate)", "ticker"].dropna().astype(str).tolist()
+    except Exception as e:
+        print(f"[WARN] fotografia universo illeggibile: {e}", file=sys.stderr)
+        return []
 
 
 EU_EXCHANGES = {  # regione Yahoo -> borsa principale
@@ -1131,6 +1168,11 @@ def load_universe_checked():
     print("Costruzione universo…")
     universe = build_universe()
     print(f"Universo totale: {len(universe)} ticker unici")
+    n_usa = sum(1 for v in universe.values() if v == "USA (altre quotate)")
+    if n_usa < 3000:
+        print(f"ERRORE: titoli USA mancanti ({n_usa}): universo parziale. Interrompo "
+              "senza sovrascrivere i risultati.", file=sys.stderr)
+        sys.exit(1)
     if len(universe) < 200:
         print(f"ERRORE: universo troppo piccolo ({len(universe)} ticker): "
               "le fonti degli indici non sono raggiungibili. Interrompo senza "
