@@ -1,6 +1,6 @@
 {
 "nota": "Solo valori derivati dai bilanci EODHD (esiti sì/no, anni sopra soglia, data dell'ultimo bilancio annuale): nessun importo.",
-"aggiornato": "2026-12-04",
+"aggiornato": "2026-12-05",
 "titoli": {
 "0001.HK": {
 "esito": "ok",
@@ -9522,7 +9522,7 @@
 "q1_bilanci": true,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-25",
+"data": "2026-12-05",
 "codice_eodhd": "KOF.US"
 },
 "KOG.OL": {
@@ -13226,6 +13226,27 @@
 "data": "2026-12-04",
 "codice_eodhd": "QCOM.US"
 },
+"QGEN": {
+"esito": "ok",
+"ultimo_anno_fiscale": "2025-12-31",
+"storico_5_anni": true,
+"crescita_ricavi_ok": false,
+"anni_in_calo": 2,
+"anni_in_calo_ok": false,
+"debito_basso": true,
+"cassa_netta": false,
+"anni_roe_15": 1,
+"roe_stabile": false,
+"anni_margine_20": 4,
+"margini_alti": true,
+"margine_non_in_calo": true,
+"margine_lordo_stabile": false,
+"q1_bilanci": false,
+"q2_bilanci": false,
+"azioni_oltre_25_1a": false,
+"data": "2026-12-05",
+"codice_eodhd": "QGEN.US"
+},
 "QIA.DE": {
 "esito": "ok",
 "ultimo_anno_fiscale": "2025-12-31",
@@ -13475,7 +13496,7 @@
 "q1_bilanci": false,
 "q2_bilanci": false,
 "azioni_oltre_25_1a": false,
-"data": "2026-11-10",
+"data": "2026-12-05",
 "codice_eodhd": "RELY.US"
 },
 "REN.AS": {
