@@ -1,37 +1,23 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-08",
  "fonte_universo": "universe.json",
- "universo": 9955,
- "gruppo_del_giorno": 0,
- "prioritari": 486,
- "recupero_in_coda": 7377,
- "recupero_mai_fotografati": 2,
- "da_scaricare": 2282,
+ "universo": 9950,
+ "gruppo_del_giorno": 1,
+ "prioritari": 348,
+ "recupero_in_coda": 7417,
+ "recupero_mai_fotografati": 7,
+ "da_scaricare": 2236,
  "saltati_per_borsa": {
-  "HK": 20,
+  "HK": 25,
   "LS": 3,
-  "MI": 33,
+  "MI": 34,
   "T": 1,
-  "VI": 8
+  "VI": 17
  },
- "saltati_totale": 65,
+ "saltati_totale": 80,
  "cap_crediti": 25000,
  "residuo_min": 5000,
- "crediti_rimasti_prima": 99970,
- "esiti": {
-  "non_scaricato": 7180,
-  "non_trovato": 13,
-  "ok": 1854,
-  "senza_stime": 612
- },
- "righe_nel_file": 2479,
- "recupero_scaricati": 197,
- "risposte_429": 21,
- "chiamate": 2500,
- "crediti_stimati": 25000,
- "crediti_rimasti_dopo": 75180,
- "crediti_usati": 24790,
- "interrotto": "tetto di 25000 crediti raggiunto",
- "file": "snapshots/stime/2026-12-05.csv.gz",
- "generated_at_utc": "2026-12-05T03:14:21.117671+00:00"
+ "crediti_rimasti_prima": 20,
+ "interrotto": "crediti rimasti 20, soglia 5000: nessuno scarico oggi",
+ "generated_at_utc": "2026-12-08T07:23:07.007874+00:00"
 }
