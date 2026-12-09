@@ -1,64 +1,64 @@
 # Screening Moonshot — 2026-12-09
 
-Universo: 9938 | Candidate: **177** | Nuove oggi: **6** | Uscite: 2 | Non valutabili: 24
+Universo: 9857 | Candidate: **172** | Nuove oggi: **1** | Uscite: 6 | Non valutabili: 25
 
 † = passa solo coi criteri nuovi del 10/10/2026 (Europa mid/small, settori, debito/EBITDA, liquidità); ⟳ = ciclico
 
 Dal 08/11/2026 è la lista **Crescita**: stesse regole a ogni taglia, divisa per fascia (capitalizzazione in dollari). ⚠ = fascia piccola, alto rischio: va radiografata titolo per titolo. Nel punteggio il prezzo vicino al massimo vale mezzo punto (era 1).
 
-Per fascia: piccola 53, media 76, grande 48
+Per fascia: piccola 53, media 74, grande 45
 
 | Ticker | Nome | Fascia | Score | Ricavi q/q | Margine lordo | % dal max 52w | FCF+ | Accel. | Nuovo |
 |---|---|---|---|---|---|---|---|---|---|
-| AII † | American Integrity Insurance G | piccola ⚠ | 4.5 | 83% | 52% | 95% | ✓ | – |  |
-| ASND | Ascendis Pharma A/S | grande | 4.5 | 73% | 92% | 96% | ✓ | – |  |
-| GKOS | Glaukos Corporation | grande | 4.5 | 58% | 81% | 96% | ✓ | – |  |
-| ZETA | Zeta Global Holdings Corp. | media | 4.5 | 46% | 60% | 91% | ✓ | – |  |
-| SECT-B.ST † | Sectra AB (publ) | media | 4.5 | 43% | 36% | 98% | ✓ | – |  |
-| NET | Cloudflare, Inc. | grande | 4.5 | 39% | 72% | 97% | ✓ | – |  |
-| REGN | Regeneron Pharmaceuticals, Inc | grande | 4.5 | 36% | 47% | 100% | ✓ | – |  |
-| U | Unity Software Inc. | grande | 4.5 | 32% | 78% | 96% | ✓ | – |  |
-| FROG | JFrog Ltd. | media | 4.5 | 31% | 78% | 98% | ✓ | – |  |
-| VCEL | Vericel Corporation | media | 4.5 | 26% | 74% | 99% | ✓ | – |  |
-| ETON | Eton Pharmaceuticals, Inc. | piccola ⚠ | 4 | 158% | 71% | 85% | ✓ | – |  |
-| PLTR | Palantir Technologies Inc. | grande | 4 | 96% | 85% | 87% | ✓ | – |  |
-| CRON | Cronos Group Inc. | piccola ⚠ | 4 | 75% | 46% | 80% | ✓ | – |  |
-| ANET | Arista Networks, Inc. | grande | 4 | 58% | 63% | 89% | ✓ | – |  |
-| P | Everpure, Inc. | grande | 4 | 51% | 69% | 71% | ✓ | – |  |
-| BLLN † | BillionToOne, Inc. | media | 4 | 47% | 71% | 69% | ✓ | – |  |
-| 2359.HK | WuXi AppTec Co., Ltd. | grande | 4 | 38% | 55% | 86% | ✓ | – |  |
-| SBC | SBC Medical Group Holdings Inc | piccola ⚠ | 4 | 35% | 72% | 88% | ✓ | – |  |
-| NTAP | NetApp, Inc. | grande | 4 | 35% | 69% | 73% | ✓ | – |  |
-| RBRK | Rubrik, Inc. | grande | 4 | 32% | 80% | 86% | ✓ | – |  |
-| FIGS | FIGS, Inc. | media | 4 | 26% | 68% | 90% | ✓ | – |  |
-| EQH † | Equitable Holdings, Inc. | media | 3.5 | 172% | 32% | 93% | ✓ | – |  |
-| KNSA | Kiniksa Pharmaceuticals Intern | media | 3.5 | 58% | 54% | 97% | ✓ | – |  |
-| MILDEF.ST † | MilDef Group AB (publ) | piccola ⚠ | 3.5 | 54% | 46% | 96% | ✓ | – |  |
-| HNGE † | Hinge Health, Inc. | media | 3.5 | 52% | 86% | 97% | ✓ | – |  |
-| REP.MC † ⟳ | Repsol, S.A. | grande | 3.5 | 52% | 34% | 90% | ✓ | – |  |
-| CHG.DE † | CHAPTERS Group AG | piccola ⚠ | 3.5 | 48% | 30% | 90% | ✓ | – |  |
-| BPT.L † | Bridgepoint Group plc | media | 3.5 | 45% | 69% | 98% | ✓ | – |  |
-| TBTG.L † | The Beauty Tech Group plc | piccola ⚠ | 3.5 | 44% | 64% | 93% | ✓ | – |  |
-| RS † ⟳ | Reliance, Inc. | grande | 3.5 | 43% | 28% | 91% | ✓ | – |  |
-| EOG † ⟳ | EOG Resources, Inc. | grande | 3.5 | 43% | 63% | 90% | ✓ | – |  |
-| RSKD | Riskified Ltd. | piccola ⚠ | 3.5 | 41% | 49% | 98% | ✓ | – |  |
-| CDNA | CareDx, Inc. | media | 3.5 | 39% | 71% | 94% | ✓ | – |  |
-| PANW † | Palo Alto Networks, Inc. | grande | 3.5 | 39% | 69% | 98% | ✓ | – |  |
-| BONEX.ST † | Bonesupport Holding AB (publ) | media | 3.5 | 39% | 92% | 97% | ✓ | – |  |
-| ZAP.OL † | Zaptec ASA | piccola ⚠ | 3.5 | 39% | 41% | 97% | ✓ | – |  |
-| SHEL † ⟳ | Shell plc | grande | 3.5 | 36% | 27% | 91% | ✓ | – |  |
-| SHEL.L † ⟳ | Shell plc | grande | 3.5 | 36% | 27% | 92% | ✓ | – |  |
-| SHELL.AS † ⟳ | Shell plc | grande | 3.5 | 36% | 27% | 92% | ✓ | – | 🆕 |
-| ONC | BeOne Medicines AG | grande | 3.5 | 34% | 89% | 98% | ✓ | – |  |
+| U | Unity Software Inc. | grande | 7.5 | 32% | 78% | 97% | ✓ | ✓ |  |
+| VCEL | Vericel Corporation | media | 7.5 | 26% | 74% | 97% | ✓ | ✓ |  |
+| FIGS | FIGS, Inc. | media | 7.5 | 26% | 68% | 90% | ✓ | ✓ |  |
+| ETON | Eton Pharmaceuticals, Inc. | piccola ⚠ | 7 | 158% | 71% | 85% | ✓ | ✓ |  |
+| PLTR | Palantir Technologies Inc. | grande | 7 | 96% | 85% | 88% | ✓ | ✓ |  |
+| CRON | Cronos Group Inc. | piccola ⚠ | 7 | 75% | 46% | 78% | ✓ | ✓ |  |
+| ANET | Arista Networks, Inc. | grande | 7 | 58% | 63% | 89% | ✓ | ✓ |  |
+| ZETA | Zeta Global Holdings Corp. | media | 7 | 46% | 60% | 88% | ✓ | ✓ |  |
+| NTAP | NetApp, Inc. | grande | 7 | 35% | 69% | 75% | ✓ | ✓ |  |
+| FROG | JFrog Ltd. | media | 7 | 31% | 78% | 90% | ✓ | ✓ |  |
+| AII † | American Integrity Insurance G | piccola ⚠ | 6.5 | 83% | 52% | 93% | ✓ | ✓ |  |
+| KNSA | Kiniksa Pharmaceuticals Intern | media | 6.5 | 58% | 54% | 98% | ✓ | ✓ |  |
+| GKOS | Glaukos Corporation | grande | 6.5 | 58% | 81% | 93% | ✓ | ✓ |  |
+| MILDEF.ST † | MilDef Group AB (publ) | piccola ⚠ | 6.5 | 54% | 46% | 99% | ✓ | ✓ |  |
+| SECT-B.ST † | Sectra AB (publ) | media | 6.5 | 43% | 36% | 100% | ✓ | ✓ |  |
+| BP.L † ⟳ | BP p.l.c. | grande | 6.5 | 41% | 30% | 90% | ✓ | ✓ |  |
+| RSKD | Riskified Ltd. | piccola ⚠ | 6.5 | 41% | 49% | 92% | ✓ | ✓ |  |
+| CDNA | CareDx, Inc. | media | 6.5 | 39% | 71% | 93% | ✓ | ✓ |  |
+| NET | Cloudflare, Inc. | grande | 6.5 | 39% | 72% | 90% | ✓ | ✓ |  |
+| ZAP.OL † | Zaptec ASA | piccola ⚠ | 6.5 | 39% | 41% | 99% | ✓ | ✓ |  |
+| REGN | Regeneron Pharmaceuticals, Inc | grande | 6.5 | 36% | 47% | 98% | ✓ | ✓ |  |
+| EVER | EverQuote, Inc. | piccola ⚠ | 6.5 | 25% | 98% | 94% | ✓ | ✓ |  |
+| NLST | Netlist, Inc. | piccola ⚠ | 6 | 149% | 31% | 71% | ✓ | ✓ |  |
+| LPG † ⟳ | Dorian LPG Ltd. | media | 6 | 83% | 77% | 84% | ✓ | ✓ |  |
+| APH † | Amphenol Corporation | grande | 6 | 65% | 39% | 85% | ✓ | ✓ |  |
+| REP.MC † ⟳ | Repsol, S.A. | grande | 6 | 52% | 34% | 88% | ✓ | ✓ |  |
+| P | Everpure, Inc. | grande | 6 | 51% | 69% | 72% | ✓ | ✓ |  |
+| PAYS † | Paysign, Inc. | piccola ⚠ | 6 | 43% | 63% | 85% | ✓ | ✓ |  |
+| GLBE | Global-E Online Ltd. | media | 6 | 42% | 45% | 82% | ✓ | ✓ |  |
+| UI † | Ubiquiti Inc. | grande | 6 | 40% | 47% | 67% | ✓ | ✓ |  |
+| JUP.L † | Jupiter Fund Management Plc | piccola ⚠ | 6 | 39% | 100% | 88% | ✓ | ✓ |  |
+| BITTI.HE † | Bittium Oyj | piccola ⚠ | 6 | 37% | 41% | 81% | ✓ | ✓ |  |
+| SBC | SBC Medical Group Holdings Inc | piccola ⚠ | 6 | 35% | 72% | 87% | ✓ | ✓ |  |
+| CRL.MI † | Carel Industries S.p.A. | media | 6 | 32% | 49% | 84% | ✓ | ✓ |  |
+| YOU † | Clear Secure, Inc. | media | 6 | 28% | 67% | 81% | ✓ | ✓ |  |
+| TXN | Texas Instruments Incorporated | grande | 6 | 28% | 60% | 84% | ✓ | ✓ |  |
+| GENC | Gencor Industries, Inc. | piccola ⚠ | 6 | 25% | 29% | 86% | ✓ | ✓ |  |
+| EQH † | Equitable Holdings, Inc. | media | 5.5 | 172% | 32% | 91% | ✓ | ✓ |  |
+| BIOA-B.ST † | BioArctic AB (publ) | media | 5.5 | 146% | 93% | 96% | ✓ | ✓ |  |
+| ASND | Ascendis Pharma A/S | grande | 5.5 | 73% | 92% | 96% | ✓ | – |  |
 
 ## Crescita piccola (0,15-2 Mld$): 53 — ⚠ alto rischio
 
-AII (4.5), ETON (4), CRON (4), SBC (4), MILDEF.ST (3.5), CHG.DE (3.5), TBTG.L (3.5), RSKD (3.5), ZAP.OL (3.5), HIPO (3.5), EVER (3.5), ALEC (3), NLST (3), SCZM (3), F3C.DE (3), LEGH (3), APN.L (3), PAYS (3), CKN.L (3), JUP.L (3), BITTI.HE (3), KNOS.L (3), GENC (3), WWH.L (2.5), RFX.L (2.5), FMM-B.ST (2.5), SLYG.DE (2.5), PAT.DE (2.5), OIG (2), FQT.VI (2), TK (2), AIN (2), BSL.DE (2), HTRO.ST (2), FPE.MI (2), BBNX (2), DSP (2), IDUN-B.ST (2), CSN.L (1.5), WSG.ST (1.5), FCH.L (1.5), GRVY (1.5), CBLL (1.5), PRG (1.5), EVC (1), KMTS (1), ICP1V.HE (1), WVIA.L (1), NORBT.OL (1), KARNEL-B.ST (1), QTCOM.HE (1), IG.CO (0.5), HANZA.ST (0)
+ETON (7), CRON (7), AII (6.5), MILDEF.ST (6.5), RSKD (6.5), ZAP.OL (6.5), EVER (6.5), NLST (6), PAYS (6), JUP.L (6), BITTI.HE (6), SBC (6), GENC (6), RFX.L (5.5), APN.L (5.5), CKN.L (5.5), PAT.DE (5.5), ALEC (5), F3C.DE (5), LEGH (5), FMM-B.ST (5), FQT.VI (5), KNOS.L (5), BSL.DE (5), FPE.MI (5), WSG.ST (4.5), FCH.L (4.5), TBTG.L (4.5), PRG (4.5), TK (4), NORBT.OL (4), AIN (4), KARNEL-B.ST (4), HTRO.ST (4), IDUN-B.ST (4), HANZA.ST (3.5), CHG.DE (3.5), GRVY (3.5), HIPO (3.5), EVC (3), ALMR (3), ICP1V.HE (3), COM.MI (3), QTCOM.HE (3), WWH.L (2.5), SLYG.DE (2.5), KMTS (2), OIG (2), BBNX (2), CSN.L (1.5), WVIA.L (1.5), CBLL (1.5), IG.CO (0.5)
 
-## Crescita media (2-15 Mld$): 76
+## Crescita media (2-15 Mld$): 74
 
-ZETA (4.5), SECT-B.ST (4.5), FROG (4.5), VCEL (4.5), BLLN (4), FIGS (4), EQH (3.5), KNSA (3.5), HNGE (3.5), BPT.L (3.5), CDNA (3.5), BONEX.ST (3.5), ATAT (3.5), CAMX.ST (3.5), AXGN (3.5), BRZE (3.5), FPE3.DE (3.5), FLYW (3.5), LIFE (3), FRO (3), LPG (3), WHD (3), TNK (3), TRMD (3), GLBE (3), PTRN (3), MYCR.ST (3), CRL.MI (3), YOU (3), BIOA-B.ST (2.5), JAN (2.5), LCLN (2.5), ZIM (2.5), ELF (2.5), THEON.AS (2.5), NAVN (2.5), CHYM (2.5), KRYS (2.5), CR (2.5), LFST (2.5), PTGX (2), LQDA (2), DHT (2), INSW (2), RDN (2), AYA (2), ALMR (2), IMAX (2), HTFL (2), MEOH (2), VIRT (2), FLOC (2), TMDX (2), HALO (2), ASMDEE-B.ST (2), SLDE (2), TXR (2), VIA (2), CGAU (2), ROVI.MC (2), TREX (2), BB (2), CHA (2), RYTM (1.5), FRHC (1.5), TGTX (1.5), XERS (1.5), CMCX.L (1), XMTR (1), MIRM (1), SBLK (1), AAMI (1), TWST (1), GIMB.BR (0.5), HHH (0), TVTX (0)
+VCEL (7.5), FIGS (7.5), ZETA (7), FROG (7), KNSA (6.5), SECT-B.ST (6.5), CDNA (6.5), LPG (6), GLBE (6), CRL.MI (6), YOU (6), EQH (5.5), BIOA-B.ST (5.5), HNGE (5.5), BPT.L (5.5), CR (5.5), LFST (5.5), FPE3.DE (5.5), LQDA (5), DHT (5), LIFE (5), FRO (5), AYA (5), IMAX (5), WHD (5), TNK (5), HTFL (5), MEOH (5), VIRT (5), TRMD (5), HALO (5), PTRN (5), MYCR.ST (5), ASMDEE-B.ST (5), TXR (5), CGAU (5), BB (5), PTGX (4.5), LCLN (4.5), ZIM (4.5), ELF (4.5), XERS (4.5), NAVN (4.5), BONEX.ST (4.5), CHYM (4.5), ATAT (4.5), CAMX.ST (4.5), AXGN (4.5), INSW (4), RDN (4), FRHC (4), CMCX.L (4), BLLN (4), XMTR (4), TWST (4), TREX (4), KRYS (3.5), NTSK (3.5), FLYW (3.5), TMDX (3), SBLK (3), AAMI (3), VIA (3), RYTM (2.5), JAN (2.5), GIMB.BR (2.5), TGTX (2.5), THEON.AS (2.5), HHH (2), FLOC (2), MIRM (2), SLDE (2), CHA (2), TVTX (1)
 
-## Crescita grande (oltre 15 Mld$): 48
+## Crescita grande (oltre 15 Mld$): 45
 
-ASND (4.5), GKOS (4.5), NET (4.5), REGN (4.5), U (4.5), PLTR (4), ANET (4), P (4), 2359.HK (4), NTAP (4), RBRK (4), REP.MC (3.5), RS (3.5), EOG (3.5), PANW (3.5), SHEL (3.5), SHEL.L (3.5), SHELL.AS (3.5), ONC (3.5), IOT (3.5), NTSK (3.5), APH (3), SU (3), BP.L (3), NBIX (3), UI (3), COP (3), CRWD (3), TXN (3), 1113.HK (2.5), KOG.OL (2.5), AM.PA (2.5), LLY (2.5), ORNBV.HE (2.5), RGLD (2), APP (2), BP (2), ARXS (2), CVX (2), NTRA (2), SHOP (2), EQT.ST (2), PFG (2), ARGX (1.5), GALD.SW (1.5), SNOW (1), GH (1), META (1)
+U (7.5), PLTR (7), ANET (7), NTAP (7), GKOS (6.5), BP.L (6.5), NET (6.5), REGN (6.5), APH (6), REP.MC (6), P (6), UI (6), TXN (6), ASND (5.5), KOG.OL (5.5), NBIX (5.5), PANW (5.5), LLY (5.5), SHEL (5.5), SHEL.L (5.5), SHELL.AS (5.5), ORNBV.HE (5.5), RGLD (5), APP (5), SU (5), RS (5), EOG (5), BP (5), CVX (5), RBRK (5), SHOP (5), COP (5), AM.PA (4.5), ONC (4.5), IOT (4.5), GALD.SW (4.5), SNOW (4), GH (4), EQT.ST (4), PFG (4), CRWD (3), META (3), ARGX (2.5), NTRA (2), ARXS (0)
