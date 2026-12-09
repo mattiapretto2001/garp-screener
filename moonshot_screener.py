@@ -210,10 +210,19 @@ def _operating_margin_trend(tk):
         inc = tk.income_stmt
         if inc is None or inc.empty:
             return None
-        if "Operating Income" not in inc.index or "Total Revenue" not in inc.index:
+        if "Operating Income" not in inc.index:
+            return None
+        # Dal 05-08/12/2026 Yahoo non dà più "Total Revenue" (yfinance #3095):
+        # si ripiega su "Operating Revenue"
+        rev = None
+        for name in ("Total Revenue", "Operating Revenue"):
+            if name in inc.index:
+                rev = inc.loc[name].dropna().sort_index()
+                if len(rev):
+                    break
+        if rev is None or not len(rev):
             return None
         oi = inc.loc["Operating Income"].dropna().sort_index()
-        rev = inc.loc["Total Revenue"].dropna().sort_index()
         common = oi.index.intersection(rev.index)
         if len(common) < 2:
             return None

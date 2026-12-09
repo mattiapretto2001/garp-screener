@@ -553,15 +553,30 @@ def build_universe():
 # ----------------------------- Screening -----------------------------
 
 
+REVENUE_ROWS = ("Total Revenue", "Operating Revenue")
+
+
+def revenue_row(inc):
+    """Riga dei ricavi del bilancio: "Total Revenue", altrimenti "Operating Revenue".
+    Dal 05-08/12/2026 Yahoo non restituisce più TotalRevenue (yfinance issue
+    #3095); OperatingRevenue coincide per le non finanziarie, e il settore
+    finanziario è già escluso. Ritorna la serie ordinata o None."""
+    if inc is None or getattr(inc, "empty", True):
+        return None
+    for name in REVENUE_ROWS:
+        if name in inc.index:
+            row = inc.loc[name].dropna().sort_index()
+            if len(row):
+                return row
+    return None
+
+
 def sales_cagr_multi_year(tk: yf.Ticker):
     """CAGR dei ricavi sugli anni fiscali disponibili (yfinance ne espone ~4).
     Richiede almeno 3 anni di dati; ritorna None se non calcolabile."""
     try:
-        inc = tk.income_stmt
-        if inc is None or inc.empty or "Total Revenue" not in inc.index:
-            return None
-        rev = inc.loc["Total Revenue"].dropna().sort_index()
-        if len(rev) < 3:
+        rev = revenue_row(tk.income_stmt)
+        if rev is None or len(rev) < 3:
             return None
         first, last = float(rev.iloc[0]), float(rev.iloc[-1])
         years = (rev.index[-1] - rev.index[0]).days / 365.25

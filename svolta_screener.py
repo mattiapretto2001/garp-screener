@@ -373,7 +373,10 @@ def _row(df, *names):
         if n in df.index:
             r = df.loc[n]
             r = r[r.notna()].sort_index()
-            return r if len(r) else None
+            if len(r):
+                return r
+            # riga presente ma vuota (es. "Total Revenue" da dic. 2026):
+            # si prova il nome successivo invece di arrendersi
     return None
 
 
