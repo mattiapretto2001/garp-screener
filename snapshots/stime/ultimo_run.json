@@ -1,23 +1,22 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "fonte_universo": "universe.json",
- "universo": 9906,
- "gruppo_del_giorno": 4,
- "prioritari": 464,
- "recupero_in_coda": 7356,
- "recupero_mai_fotografati": 40,
- "da_scaricare": 2248,
+ "universo": 9815,
+ "gruppo_del_giorno": 0,
+ "prioritari": 468,
+ "recupero_in_coda": 7348,
+ "recupero_mai_fotografati": 47,
+ "da_scaricare": 2252,
  "saltati_per_borsa": {
-  "HK": 25,
-  "LS": 8,
-  "MI": 42,
+  "LS": 3,
+  "MI": 35,
   "T": 1,
-  "VI": 11
+  "VI": 9
  },
- "saltati_totale": 87,
+ "saltati_totale": 48,
  "cap_crediti": 25000,
  "residuo_min": 5000,
  "crediti_rimasti_prima": 20,
  "interrotto": "crediti rimasti 20, soglia 5000: nessuno scarico oggi",
- "generated_at_utc": "2026-12-25T01:54:03.312770+00:00"
+ "generated_at_utc": "2026-12-26T01:48:29.534713+00:00"
 }

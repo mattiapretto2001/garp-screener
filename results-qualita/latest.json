@@ -1,7 +1,7 @@
 {
  "screener": "qualita",
- "date": "2026-12-25",
- "generated_at_utc": "2026-12-25T01:54:01.216785+00:00",
+ "date": "2026-12-26",
+ "generated_at_utc": "2026-12-26T01:48:27.340641+00:00",
  "duration_seconds": 0,
  "criteria": {
   "mcap_min_usd": 5000000000.0,
@@ -30,107 +30,21 @@
  "licenza": "Dai bilanci EODHD sono salvati solo valori derivati (esiti sì/no, anni sopra soglia, punteggio, data dell'ultimo bilancio, sì/no azioni oltre +25% in un anno): nessun importo.",
  "fonte_info": "partials/info-*.json",
  "primo_filtro": {
-  "universo": 9697,
+  "universo": 9791,
   "non_azioni": 15,
-  "settore": 4257,
-  "capitalizzazione": 4215,
-  "roe": 379,
-  "solo_margine_lordo": 239,
-  "candidati": 831
+  "settore": 4291,
+  "capitalizzazione": 4290,
+  "roe": 367,
+  "solo_margine_lordo": 235,
+  "candidati": 828
  },
- "societa_valutate": 770,
- "senza_dati_count": 23,
+ "societa_valutate": 764,
+ "senza_dati_count": 28,
  "senza_dati": [
-  {
-   "ticker": "LFTO",
-   "altri_ticker": [],
-   "name": "Liftoff Mobile, Inc.",
-   "motivo": "non ancora scaricato"
-  },
-  {
-   "ticker": "MYRG",
-   "altri_ticker": [],
-   "name": "MYR Group Inc.",
-   "motivo": "non ancora scaricato"
-  },
-  {
-   "ticker": "AGX",
-   "altri_ticker": [],
-   "name": "Argan, Inc.",
-   "motivo": "non ancora scaricato"
-  },
-  {
-   "ticker": "CHEF",
-   "altri_ticker": [],
-   "name": "The Chefs' Warehouse, Inc.",
-   "motivo": "non ancora scaricato"
-  },
-  {
-   "ticker": "KR",
-   "altri_ticker": [],
-   "name": "The Kroger Co.",
-   "motivo": "non ancora scaricato"
-  },
-  {
-   "ticker": "MAIRE.MI",
-   "altri_ticker": [],
-   "name": "Maire S.p.A.",
-   "motivo": "borsa non coperta da EODHD"
-  },
   {
    "ticker": "MONC.MI",
    "altri_ticker": [],
    "name": "Moncler S.p.A.",
-   "motivo": "borsa non coperta da EODHD"
-  },
-  {
-   "ticker": "PRY.MI",
-   "altri_ticker": [],
-   "name": "Prysmian S.p.A.",
-   "motivo": "borsa non coperta da EODHD"
-  },
-  {
-   "ticker": "BNTX.VI",
-   "altri_ticker": [
-    "BNTX"
-   ],
-   "name": "BioNTech SE",
-   "motivo": "EODHD non conosce il titolo"
-  },
-  {
-   "ticker": "PIRC.MI",
-   "altri_ticker": [],
-   "name": "Pirelli & C. S.p.A.",
-   "motivo": "borsa non coperta da EODHD"
-  },
-  {
-   "ticker": "CPR.MI",
-   "altri_ticker": [],
-   "name": "Davide Campari-Milano N.V.",
-   "motivo": "borsa non coperta da EODHD"
-  },
-  {
-   "ticker": "DLG.MI",
-   "altri_ticker": [],
-   "name": "De'Longhi S.p.A.",
-   "motivo": "borsa non coperta da EODHD"
-  },
-  {
-   "ticker": "BC.MI",
-   "altri_ticker": [],
-   "name": "Brunello Cucinelli S.p.A.",
-   "motivo": "borsa non coperta da EODHD"
-  },
-  {
-   "ticker": "LTMC.MI",
-   "altri_ticker": [],
-   "name": "Lottomatica Group S.p.A.",
-   "motivo": "borsa non coperta da EODHD"
-  },
-  {
-   "ticker": "PST.MI",
-   "altri_ticker": [],
-   "name": "Poste Italiane S.p.A.",
    "motivo": "borsa non coperta da EODHD"
   },
   {
@@ -140,27 +54,33 @@
    "motivo": "non ancora scaricato"
   },
   {
-   "ticker": "SWEC-B.ST",
+   "ticker": "MYRG",
    "altri_ticker": [],
-   "name": "Sweco AB (publ)",
+   "name": "MYR Group Inc.",
+   "motivo": "non ancora scaricato"
+  },
+  {
+   "ticker": "BC.MI",
+   "altri_ticker": [],
+   "name": "Brunello Cucinelli S.p.A.",
+   "motivo": "borsa non coperta da EODHD"
+  },
+  {
+   "ticker": "NTES",
+   "altri_ticker": [],
+   "name": "NetEase, Inc.",
+   "motivo": "non ancora scaricato"
+  },
+  {
+   "ticker": "SHC",
+   "altri_ticker": [],
+   "name": "Sotera Health Company",
    "motivo": "non ancora scaricato"
   },
   {
    "ticker": "DG.SW",
    "altri_ticker": [],
    "name": "VINCI S.A. INH.   EO 2,50",
-   "motivo": "non ancora scaricato"
-  },
-  {
-   "ticker": "ENX.VI",
-   "altri_ticker": [],
-   "name": "Euronext N.V.",
-   "motivo": "EODHD non conosce il titolo"
-  },
-  {
-   "ticker": "SHC",
-   "altri_ticker": [],
-   "name": "Sotera Health Company",
    "motivo": "non ancora scaricato"
   },
   {
@@ -176,16 +96,133 @@
    "motivo": "non ancora scaricato"
   },
   {
+   "ticker": "TCOM",
+   "altri_ticker": [],
+   "name": "Trip.com Group Limited",
+   "motivo": "non ancora scaricato"
+  },
+  {
+   "ticker": "ZTO",
+   "altri_ticker": [],
+   "name": "ZTO Express (Cayman) Inc.",
+   "motivo": "non ancora scaricato"
+  },
+  {
+   "ticker": "PRY.MI",
+   "altri_ticker": [],
+   "name": "Prysmian S.p.A.",
+   "motivo": "borsa non coperta da EODHD"
+  },
+  {
+   "ticker": "KR",
+   "altri_ticker": [],
+   "name": "The Kroger Co.",
+   "motivo": "non ancora scaricato"
+  },
+  {
+   "ticker": "MAIRE.MI",
+   "altri_ticker": [],
+   "name": "Maire S.p.A.",
+   "motivo": "borsa non coperta da EODHD"
+  },
+  {
+   "ticker": "PIRC.MI",
+   "altri_ticker": [],
+   "name": "Pirelli & C. S.p.A.",
+   "motivo": "borsa non coperta da EODHD"
+  },
+  {
+   "ticker": "PST.MI",
+   "altri_ticker": [],
+   "name": "Poste Italiane S.p.A.",
+   "motivo": "borsa non coperta da EODHD"
+  },
+  {
+   "ticker": "CHEF",
+   "altri_ticker": [],
+   "name": "The Chefs' Warehouse, Inc.",
+   "motivo": "non ancora scaricato"
+  },
+  {
+   "ticker": "LTMC.MI",
+   "altri_ticker": [],
+   "name": "Lottomatica Group S.p.A.",
+   "motivo": "borsa non coperta da EODHD"
+  },
+  {
+   "ticker": "SCT.L",
+   "altri_ticker": [],
+   "name": "Softcat plc",
+   "motivo": "non ancora scaricato"
+  },
+  {
+   "ticker": "SPOT.VI",
+   "altri_ticker": [
+    "SPOT"
+   ],
+   "name": "Spotify Technology S.A.",
+   "motivo": "dato EODHD oltre 45 giorni"
+  },
+  {
+   "ticker": "AGX",
+   "altri_ticker": [],
+   "name": "Argan, Inc.",
+   "motivo": "non ancora scaricato"
+  },
+  {
+   "ticker": "BNTX.VI",
+   "altri_ticker": [
+    "BNTX"
+   ],
+   "name": "BioNTech SE",
+   "motivo": "dato EODHD oltre 45 giorni"
+  },
+  {
+   "ticker": "CPR.MI",
+   "altri_ticker": [],
+   "name": "Davide Campari-Milano N.V.",
+   "motivo": "borsa non coperta da EODHD"
+  },
+  {
+   "ticker": "DLG.MI",
+   "altri_ticker": [],
+   "name": "De'Longhi S.p.A.",
+   "motivo": "borsa non coperta da EODHD"
+  },
+  {
+   "ticker": "LFTO",
+   "altri_ticker": [],
+   "name": "Liftoff Mobile, Inc.",
+   "motivo": "non ancora scaricato"
+  },
+  {
+   "ticker": "TEO",
+   "altri_ticker": [],
+   "name": "Telecom Argentina S.A.",
+   "motivo": "non ancora scaricato"
+  },
+  {
+   "ticker": "SWEC-B.ST",
+   "altri_ticker": [],
+   "name": "Sweco AB (publ)",
+   "motivo": "non ancora scaricato"
+  },
+  {
    "ticker": "SAF.SW",
    "altri_ticker": [],
    "name": null,
    "motivo": "non ancora scaricato"
   }
  ],
- "passed_count": 120,
- "q1_count": 109,
- "q2_count": 53,
+ "passed_count": 116,
+ "q1_count": 105,
+ "q2_count": 51,
  "new_today": [
+  "ENX.PA",
+  "RMD",
+  "VRTX"
+ ],
+ "dropped_since_yesterday": [
   "0300.HK",
   "0669.HK",
   "2020.HK",
@@ -194,16 +231,10 @@
   "9633.HK",
   "9999.HK"
  ],
- "dropped_since_yesterday": [
-  "HLMA.L",
-  "ITX.MC",
-  "RMD",
-  "VRTX"
- ],
  "eodhd": {
   "tetto": 15000,
   "riserva": 5000,
-  "da_scaricare": 783,
+  "da_scaricare": 782,
   "scaricati": 0,
   "crediti_usati": 0,
   "esiti": {},
@@ -706,7 +737,7 @@
    "market_cap": 296318369792.0,
    "market_cap_usd": 296318369792.0,
    "price": 234.54,
-   "pct_of_52w_high": 0.9930140988187476,
+   "pct_of_52w_high": 0.9928459552131398,
    "roe_yahoo": 0.33519,
    "peg": 0.7658873690621194,
    "peg_source": "PE/earningsGrowth",
@@ -748,7 +779,7 @@
    "price": 297.52,
    "pct_of_52w_high": 0.40223342842078225,
    "roe_yahoo": 0.4337,
-   "peg": 0.5483744110854504,
+   "peg": 0.5444636720554272,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "AMAT.US",
@@ -856,25 +887,25 @@
    "azioni_oltre_25_1a": false
   },
   {
-   "ticker": "CPRT",
+   "ticker": "RMD",
    "altri_ticker": [],
-   "name": "Copart, Inc.",
-   "sector": "Industrials",
-   "industry": "Specialty Business Services",
+   "name": "ResMed Inc.",
+   "sector": "Healthcare",
+   "industry": "Medical Instruments & Supplies",
    "country": "United States",
    "currency": "USD",
-   "market_cap": 29779040256.0,
-   "market_cap_usd": 29779040256.0,
-   "price": 34.14,
-   "pct_of_52w_high": 0.8169418521177315,
-   "roe_yahoo": 0.15275,
-   "peg": null,
-   "peg_source": null,
+   "market_cap": 34209208320.0,
+   "market_cap_usd": 34209208320.0,
+   "price": 243.21,
+   "pct_of_52w_high": 0.8758958475888644,
+   "roe_yahoo": 0.26400998,
+   "peg": 0.9547531896551723,
+   "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
-   "codice_eodhd": "CPRT.US",
-   "dati_eodhd_del": "2026-12-02",
+   "codice_eodhd": "RMD.US",
+   "dati_eodhd_del": "2026-12-04",
    "esito_eodhd": "ok",
-   "ultimo_anno_fiscale": "2026-07-31",
+   "ultimo_anno_fiscale": "2026-06-30",
    "q1": true,
    "q2": true,
    "q3": true,
@@ -896,25 +927,25 @@
    "azioni_oltre_25_1a": false
   },
   {
-   "ticker": "2020.HK",
+   "ticker": "CPRT",
    "altri_ticker": [],
-   "name": "ANTA Sports Products Limited",
-   "sector": "Consumer Cyclical",
-   "industry": "Leisure",
-   "country": "China",
-   "currency": "HKD",
-   "market_cap": 221085876224.0,
-   "market_cap_usd": 28298992156.672,
-   "price": 79.8,
-   "pct_of_52w_high": 0.8986486486486487,
-   "roe_yahoo": 0.24763,
-   "peg": 0.36283281609195406,
-   "peg_source": "PE/earningsGrowth",
+   "name": "Copart, Inc.",
+   "sector": "Industrials",
+   "industry": "Specialty Business Services",
+   "country": "United States",
+   "currency": "USD",
+   "market_cap": 29779040256.0,
+   "market_cap_usd": 29779040256.0,
+   "price": 34.14,
+   "pct_of_52w_high": 0.8169418521177315,
+   "roe_yahoo": 0.15275,
+   "peg": null,
+   "peg_source": null,
    "eccezione_settore": null,
-   "codice_eodhd": "2020.HK",
-   "dati_eodhd_del": "2026-12-04",
+   "codice_eodhd": "CPRT.US",
+   "dati_eodhd_del": "2026-12-02",
    "esito_eodhd": "ok",
-   "ultimo_anno_fiscale": "2025-12-31",
+   "ultimo_anno_fiscale": "2026-07-31",
    "q1": true,
    "q2": true,
    "q3": true,
@@ -1226,7 +1257,7 @@
    "market_cap": 834106097664.0,
    "market_cap_usd": 834106097664.0,
    "price": 447.41,
-   "pct_of_52w_high": 0.9999106045368198,
+   "pct_of_52w_high": 0.9997095231711132,
    "roe_yahoo": 0.63507,
    "peg": 1.6409381735159818,
    "peg_source": "PE/earningsGrowth",
@@ -1418,88 +1449,6 @@
    "azioni_oltre_25_1a": false
   },
   {
-   "ticker": "9999.HK",
-   "altri_ticker": [
-    "NTES"
-   ],
-   "name": "NetEase, Inc.",
-   "sector": "Communication Services",
-   "industry": "Electronic Gaming & Multimedia",
-   "country": "China",
-   "currency": "HKD",
-   "market_cap": 563660587008.0,
-   "market_cap_usd": 72148555137.024,
-   "price": 176.1,
-   "pct_of_52w_high": 0.7570937231298366,
-   "roe_yahoo": 0.19413,
-   "peg": null,
-   "peg_source": null,
-   "eccezione_settore": null,
-   "codice_eodhd": "9999.HK",
-   "dati_eodhd_del": "2026-12-04",
-   "esito_eodhd": "ok",
-   "ultimo_anno_fiscale": "2025-12-31",
-   "q1": true,
-   "q2": true,
-   "q3": true,
-   "passed": true,
-   "punteggio": 5,
-   "roe_stabile": true,
-   "anni_roe_15": 5,
-   "margini_alti": true,
-   "anni_margine_20": 4,
-   "margine_non_in_calo": true,
-   "margine_lordo_stabile": true,
-   "crescita_ricavi_ok": true,
-   "anni_in_calo": 0,
-   "debito_basso": true,
-   "cassa_netta": true,
-   "peg_ok": true,
-   "storico_5_anni": true,
-   "motivi_no": [],
-   "azioni_oltre_25_1a": false
-  },
-  {
-   "ticker": "9633.HK",
-   "altri_ticker": [],
-   "name": "Nongfu Spring Co., Ltd.",
-   "sector": "Consumer Defensive",
-   "industry": "Beverages - Non-Alcoholic",
-   "country": "China",
-   "currency": "HKD",
-   "market_cap": 543879102464.0,
-   "market_cap_usd": 69616525115.392,
-   "price": 48.36,
-   "pct_of_52w_high": 0.9326904532304725,
-   "roe_yahoo": 0.49997002,
-   "peg": 1.7034166467065868,
-   "peg_source": "PE/earningsGrowth",
-   "eccezione_settore": null,
-   "codice_eodhd": "9633.HK",
-   "dati_eodhd_del": "2026-11-28",
-   "esito_eodhd": "ok",
-   "ultimo_anno_fiscale": "2025-12-31",
-   "q1": true,
-   "q2": true,
-   "q3": true,
-   "passed": true,
-   "punteggio": 5,
-   "roe_stabile": true,
-   "anni_roe_15": 5,
-   "margini_alti": true,
-   "anni_margine_20": 5,
-   "margine_non_in_calo": true,
-   "margine_lordo_stabile": true,
-   "crescita_ricavi_ok": true,
-   "anni_in_calo": 1,
-   "debito_basso": true,
-   "cassa_netta": true,
-   "peg_ok": true,
-   "storico_5_anni": true,
-   "motivi_no": [],
-   "azioni_oltre_25_1a": false
-  },
-  {
    "ticker": "IDXX",
    "altri_ticker": [],
    "name": "IDEXX Laboratories, Inc.",
@@ -1672,7 +1621,7 @@
    "price": 103.28,
    "pct_of_52w_high": 0.7707462686567165,
    "roe_yahoo": 2.16379,
-   "peg": 0.6343746305418719,
+   "peg": 0.635960591133005,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "HALO.US",
@@ -1752,7 +1701,7 @@
    "price": 289.33,
    "pct_of_52w_high": 0.46969918342830236,
    "roe_yahoo": 0.22287,
-   "peg": 0.8442438817480721,
+   "peg": 0.8608551928020567,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "NVMI.US",
@@ -1952,7 +1901,7 @@
    "price": 1051.81,
    "pct_of_52w_high": 0.9360488399619105,
    "roe_yahoo": 0.35958,
-   "peg": 1.8216189922480621,
+   "peg": 1.8598463178294573,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "COST.US",
@@ -2102,46 +2051,6 @@
    "azioni_oltre_25_1a": false
   },
   {
-   "ticker": "0300.HK",
-   "altri_ticker": [],
-   "name": "Midea Group Co., Ltd.",
-   "sector": "Consumer Cyclical",
-   "industry": "Furnishings, Fixtures & Appliances",
-   "country": "China",
-   "currency": "HKD",
-   "market_cap": 788615331840.0,
-   "market_cap_usd": 100942762475.52,
-   "price": 105.4,
-   "pct_of_52w_high": 0.9971617786187323,
-   "roe_yahoo": 0.2014,
-   "peg": 0.5450070220588235,
-   "peg_source": "PE/earningsGrowth",
-   "eccezione_settore": null,
-   "codice_eodhd": "0300.HK",
-   "dati_eodhd_del": "2026-12-01",
-   "esito_eodhd": "ok",
-   "ultimo_anno_fiscale": "2025-12-31",
-   "q1": true,
-   "q2": false,
-   "q3": true,
-   "passed": true,
-   "punteggio": 4,
-   "roe_stabile": true,
-   "anni_roe_15": 5,
-   "margini_alti": false,
-   "anni_margine_20": 0,
-   "margine_non_in_calo": true,
-   "margine_lordo_stabile": true,
-   "crescita_ricavi_ok": true,
-   "anni_in_calo": 0,
-   "debito_basso": true,
-   "cassa_netta": true,
-   "peg_ok": true,
-   "storico_5_anni": true,
-   "motivi_no": [],
-   "azioni_oltre_25_1a": false
-  },
-  {
    "ticker": "ATCO-A.ST",
    "altri_ticker": [],
    "name": "Atlas Copco AB (publ)",
@@ -2176,46 +2085,6 @@
    "anni_in_calo": 1,
    "debito_basso": true,
    "cassa_netta": false,
-   "peg_ok": true,
-   "storico_5_anni": true,
-   "motivi_no": [],
-   "azioni_oltre_25_1a": false
-  },
-  {
-   "ticker": "2359.HK",
-   "altri_ticker": [],
-   "name": "WuXi AppTec Co., Ltd.",
-   "sector": "Healthcare",
-   "industry": "Diagnostics & Research",
-   "country": "China",
-   "currency": "HKD",
-   "market_cap": 614871597056.0,
-   "market_cap_usd": 78703564423.168,
-   "price": 202.6,
-   "pct_of_52w_high": 0.9242700729927007,
-   "roe_yahoo": 0.29957,
-   "peg": 0.15508613155833986,
-   "peg_source": "PE/earningsGrowth",
-   "eccezione_settore": null,
-   "codice_eodhd": "2359.HK",
-   "dati_eodhd_del": "2026-12-01",
-   "esito_eodhd": "ok",
-   "ultimo_anno_fiscale": "2025-12-31",
-   "q1": true,
-   "q2": true,
-   "q3": true,
-   "passed": true,
-   "punteggio": 4,
-   "roe_stabile": true,
-   "anni_roe_15": 4,
-   "margini_alti": true,
-   "anni_margine_20": 5,
-   "margine_non_in_calo": true,
-   "margine_lordo_stabile": true,
-   "crescita_ricavi_ok": true,
-   "anni_in_calo": 1,
-   "debito_basso": true,
-   "cassa_netta": true,
    "peg_ok": true,
    "storico_5_anni": true,
    "motivi_no": [],
@@ -2334,46 +2203,6 @@
    "margine_lordo_stabile": true,
    "crescita_ricavi_ok": true,
    "anni_in_calo": 1,
-   "debito_basso": true,
-   "cassa_netta": true,
-   "peg_ok": true,
-   "storico_5_anni": true,
-   "motivi_no": [],
-   "azioni_oltre_25_1a": false
-  },
-  {
-   "ticker": "0669.HK",
-   "altri_ticker": [],
-   "name": "Techtronic Industries Company Limited",
-   "sector": "Industrials",
-   "industry": "Tools & Accessories",
-   "country": "Hong Kong",
-   "currency": "HKD",
-   "market_cap": 249035964416.0,
-   "market_cap_usd": 31876603445.248,
-   "price": 136.8,
-   "pct_of_52w_high": 0.883150419625565,
-   "roe_yahoo": 0.18555,
-   "peg": 1.3811207428571428,
-   "peg_source": "PE/earningsGrowth",
-   "eccezione_settore": null,
-   "codice_eodhd": "0669.HK",
-   "dati_eodhd_del": "2026-12-01",
-   "esito_eodhd": "ok",
-   "ultimo_anno_fiscale": "2025-12-31",
-   "q1": true,
-   "q2": false,
-   "q3": true,
-   "passed": true,
-   "punteggio": 4,
-   "roe_stabile": true,
-   "anni_roe_15": 5,
-   "margini_alti": false,
-   "anni_margine_20": 0,
-   "margine_non_in_calo": true,
-   "margine_lordo_stabile": true,
-   "crescita_ricavi_ok": true,
-   "anni_in_calo": 0,
    "debito_basso": true,
    "cassa_netta": true,
    "peg_ok": true,
@@ -2754,7 +2583,7 @@
    "price": 76.37,
    "pct_of_52w_high": 0.6244991413852319,
    "roe_yahoo": 0.44274,
-   "peg": 0.3766335925925926,
+   "peg": 0.3682967037037037,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "DECK.US",
@@ -2794,7 +2623,7 @@
    "price": 292.81,
    "pct_of_52w_high": 0.2911562325988386,
    "roe_yahoo": 0.44985,
-   "peg": 0.12403261654135339,
+   "peg": 0.1234760977443609,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "STRL.US",
@@ -2874,7 +2703,7 @@
    "price": 420.6,
    "pct_of_52w_high": 0.9915134370579916,
    "roe_yahoo": 0.34995,
-   "peg": 2.584808318584071,
+   "peg": 2.5992486725663717,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "SECT-B.ST",
@@ -3154,7 +2983,7 @@
    "price": 139.58,
    "pct_of_52w_high": 0.8210588235294118,
    "roe_yahoo": 0.61398,
-   "peg": 2.9455956976744186,
+   "peg": 2.956326744186047,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "TJX.US",
@@ -3170,6 +2999,46 @@
    "anni_roe_15": 5,
    "margini_alti": false,
    "anni_margine_20": 0,
+   "margine_non_in_calo": true,
+   "margine_lordo_stabile": true,
+   "crescita_ricavi_ok": true,
+   "anni_in_calo": 0,
+   "debito_basso": true,
+   "cassa_netta": false,
+   "peg_ok": true,
+   "storico_5_anni": true,
+   "motivi_no": [],
+   "azioni_oltre_25_1a": false
+  },
+  {
+   "ticker": "VRTX",
+   "altri_ticker": [],
+   "name": "Vertex Pharmaceuticals Incorporated",
+   "sector": "Healthcare",
+   "industry": "Biotechnology",
+   "country": "United States",
+   "currency": "USD",
+   "market_cap": 133211226112.0,
+   "market_cap_usd": 133211226112.0,
+   "price": 525.41,
+   "pct_of_52w_high": 0.9189505902929601,
+   "roe_yahoo": 0.20802,
+   "peg": null,
+   "peg_source": null,
+   "eccezione_settore": null,
+   "codice_eodhd": "VRTX.US",
+   "dati_eodhd_del": "2026-12-01",
+   "esito_eodhd": "ok",
+   "ultimo_anno_fiscale": "2025-12-31",
+   "q1": true,
+   "q2": true,
+   "q3": true,
+   "passed": true,
+   "punteggio": 3,
+   "roe_stabile": true,
+   "anni_roe_15": 4,
+   "margini_alti": true,
+   "anni_margine_20": 4,
    "margine_non_in_calo": true,
    "margine_lordo_stabile": true,
    "crescita_ricavi_ok": true,
@@ -3234,7 +3103,7 @@
    "price": 184.62,
    "pct_of_52w_high": 0.9330368423712538,
    "roe_yahoo": 0.35788,
-   "peg": 0.8142473067915692,
+   "peg": 0.8111919672131149,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "ABNB.US",
@@ -3436,7 +3305,7 @@
    "price": 218.67,
    "pct_of_52w_high": 0.7214450676344439,
    "roe_yahoo": 0.55483,
-   "peg": 0.36115445925925926,
+   "peg": 0.3681313185185185,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "ADSK.US",
@@ -3626,46 +3495,6 @@
    "azioni_oltre_25_1a": false
   },
   {
-   "ticker": "3692.HK",
-   "altri_ticker": [],
-   "name": "Hansoh Pharmaceutical Group Company Limited",
-   "sector": "Healthcare",
-   "industry": "Drug Manufacturers - Specialty & Generic",
-   "country": "China",
-   "currency": "HKD",
-   "market_cap": 206860320768.0,
-   "market_cap_usd": 26478121058.304,
-   "price": 34.12,
-   "pct_of_52w_high": 0.7715965626413387,
-   "roe_yahoo": 0.19396,
-   "peg": 0.8287990662650602,
-   "peg_source": "PE/earningsGrowth",
-   "eccezione_settore": null,
-   "codice_eodhd": "3692.HK",
-   "dati_eodhd_del": "2026-12-01",
-   "esito_eodhd": "ok",
-   "ultimo_anno_fiscale": "2025-12-31",
-   "q1": false,
-   "q2": true,
-   "q3": true,
-   "passed": true,
-   "punteggio": 3,
-   "roe_stabile": false,
-   "anni_roe_15": 2,
-   "margini_alti": true,
-   "anni_margine_20": 5,
-   "margine_non_in_calo": true,
-   "margine_lordo_stabile": true,
-   "crescita_ricavi_ok": true,
-   "anni_in_calo": 1,
-   "debito_basso": true,
-   "cassa_netta": true,
-   "peg_ok": true,
-   "storico_5_anni": true,
-   "motivi_no": [],
-   "azioni_oltre_25_1a": false
-  },
-  {
    "ticker": "ULTA",
    "altri_ticker": [],
    "name": "Ulta Beauty, Inc.",
@@ -3786,6 +3615,46 @@
    "azioni_oltre_25_1a": false
   },
   {
+   "ticker": "ENX.PA",
+   "altri_ticker": [],
+   "name": "Euronext N.V.",
+   "sector": "Financial Services",
+   "industry": "Financial Data & Stock Exchanges",
+   "country": "Netherlands",
+   "currency": "EUR",
+   "market_cap": 17923297280.0,
+   "market_cap_usd": 19357161062.4,
+   "price": 179.7,
+   "pct_of_52w_high": 0.995567867036011,
+   "roe_yahoo": 0.17177,
+   "peg": 0.8155873754152825,
+   "peg_source": "PE/earningsGrowth",
+   "eccezione_settore": "pagamenti e dati finanziari",
+   "codice_eodhd": "ENX.PA",
+   "dati_eodhd_del": "2026-12-02",
+   "esito_eodhd": "ok",
+   "ultimo_anno_fiscale": "2025-12-31",
+   "q1": false,
+   "q2": true,
+   "q3": true,
+   "passed": true,
+   "punteggio": 3,
+   "roe_stabile": false,
+   "anni_roe_15": 0,
+   "margini_alti": true,
+   "anni_margine_20": 5,
+   "margine_non_in_calo": true,
+   "margine_lordo_stabile": true,
+   "crescita_ricavi_ok": true,
+   "anni_in_calo": 0,
+   "debito_basso": true,
+   "cassa_netta": false,
+   "peg_ok": true,
+   "storico_5_anni": true,
+   "motivi_no": [],
+   "azioni_oltre_25_1a": false
+  },
+  {
    "ticker": "ROL",
    "altri_ticker": [],
    "name": "Rollins, Inc.",
@@ -3838,7 +3707,7 @@
    "price": 27.68,
    "pct_of_52w_high": 0.5385214007782101,
    "roe_yahoo": 0.32368,
-   "peg": 0.010374163082745571,
+   "peg": 0.010045867882332703,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "SMCI.US",
@@ -3878,7 +3747,7 @@
    "price": 182.76,
    "pct_of_52w_high": 0.9347859444529691,
    "roe_yahoo": 0.33556998,
-   "peg": 1.2243421276595743,
+   "peg": 1.2001575531914892,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "ALLE.US",
@@ -3998,7 +3867,7 @@
    "price": 126.92,
    "pct_of_52w_high": 0.8820013898540653,
    "roe_yahoo": 0.25106,
-   "peg": 0.9401481481481482,
+   "peg": 0.9616899537037037,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "EHC.US",
@@ -4318,7 +4187,7 @@
    "price": 179.36,
    "pct_of_52w_high": 0.8704683329289008,
    "roe_yahoo": 0.35996,
-   "peg": 2.4877939583333335,
+   "peg": 2.4911111458333335,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "AWI.US",
@@ -4678,7 +4547,7 @@
    "price": 36.5,
    "pct_of_52w_high": 0.9782900026802466,
    "roe_yahoo": 0.27233,
-   "peg": 1.1716743220338983,
+   "peg": 1.5781735593220338,
    "peg_source": "PE/earningsGrowth",
    "eccezione_settore": null,
    "codice_eodhd": "CPG.LSE",
@@ -5527,15 +5396,6 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "0700.HK",
-   "name": "Tencent Holdings Limited",
-   "market_cap_usd": 413779732987.904,
-   "motivi_no": [
-    "PEG 5,1 oltre 3"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "PANW",
    "name": "Palo Alto Networks, Inc.",
    "market_cap_usd": 411279949824.0,
@@ -5617,7 +5477,7 @@
     "5 anni non completi (es. patrimonio negativo)",
     "ricavi sotto +8% l'anno in 5 anni",
     "Q2: margine operativo >= 20% solo in 0 anni su 5",
-    "PEG 8,2 oltre 3"
+    "PEG 8,3 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -5750,6 +5610,17 @@
    "esito_eodhd": "ok"
   },
   {
+   "ticker": "SAP.DE",
+   "name": "SAP SE",
+   "market_cap_usd": 236493684080.64,
+   "motivi_no": [
+    "ricavi sotto +8% l'anno in 5 anni",
+    "Q1: ROE >= 15% solo in 1 anno su 5",
+    "Q2: margine operativo >= 20% solo in 3 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
    "ticker": "SHOP",
    "name": "Shopify Inc.",
    "market_cap_usd": 231561101312.0,
@@ -5817,7 +5688,7 @@
     "ricavi in calo in 2 anni su 5",
     "margine operativo dell'ultimo anno sotto la media dei 5 anni",
     "Q2: margine lordo sceso di oltre 2 punti in 4 anni",
-    "PEG 21,2 oltre 3"
+    "PEG 21,3 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -6173,16 +6044,6 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "SPOT",
-   "name": "Spotify Technology S.A.",
-   "market_cap_usd": 127754616832.0,
-   "motivi_no": [
-    "Q1: ROE >= 15% solo in 2 anni su 5",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "ADP",
    "name": "Automatic Data Processing, Inc.",
    "market_cap_usd": 125371645952.0,
@@ -6419,6 +6280,16 @@
    "esito_eodhd": "ok"
   },
   {
+   "ticker": "WM",
+   "name": "Waste Management, Inc.",
+   "market_cap_usd": 96036782080.0,
+   "motivi_no": [
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
    "ticker": "MSI",
    "name": "Motorola Solutions, Inc.",
    "market_cap_usd": 94025408512.0,
@@ -6489,7 +6360,7 @@
    "name": "Monster Beverage Corporation",
    "market_cap_usd": 87148429312.0,
    "motivi_no": [
-    "PEG 5,0 oltre 3"
+    "PEG 5,1 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -6544,7 +6415,19 @@
     "ricavi sotto +8% l'anno in 5 anni",
     "debito netto oltre 2,5 volte l'utile operativo",
     "Q2: margine operativo >= 20% solo in 0 anni su 5",
-    "PEG 6,2 oltre 3"
+    "PEG 6,3 oltre 3"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
+   "ticker": "CDI.PA",
+   "name": "Christian Dior SE",
+   "market_cap_usd": 82145985822.72,
+   "motivi_no": [
+    "ricavi in calo in 2 anni su 5",
+    "margine operativo dell'ultimo anno sotto la media dei 5 anni",
+    "Q2: margine lordo sceso di oltre 2 punti in 4 anni",
+    "PEG 18,6 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -6557,6 +6440,18 @@
     "Q1: ROE >= 15% solo in 0 anni su 5",
     "Q2: margine lordo sceso di oltre 2 punti in 4 anni",
     "PEG 10,0 oltre 3"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
+   "ticker": "SNPS",
+   "name": "Synopsys, Inc.",
+   "market_cap_usd": 81011638272.0,
+   "motivi_no": [
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "margine operativo dell'ultimo anno sotto la media dei 5 anni",
+    "Q1: ROE >= 15% solo in 3 anni su 5",
+    "Q2: margine operativo >= 20% solo in 3 anni su 5"
    ],
    "esito_eodhd": "ok"
   },
@@ -6578,7 +6473,7 @@
    "name": "BAE Systems plc",
    "market_cap_usd": 80233847070.72,
    "motivi_no": [
-    "PEG 5,6 oltre 3"
+    "PEG 5,5 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -6606,7 +6501,7 @@
   {
    "ticker": "EL.PA",
    "name": "EssilorLuxottica Société anonyme",
-   "market_cap_usd": 78589117071.36,
+   "market_cap_usd": 78627028008.96,
    "motivi_no": [
     "debito netto oltre 2,5 volte l'utile operativo",
     "Q1: ROE >= 15% solo in 0 anni su 5",
@@ -6630,7 +6525,7 @@
    "name": "MercadoLibre, Inc.",
    "market_cap_usd": 77555965952.0,
    "motivi_no": [
-    "PEG 6,4 oltre 3"
+    "PEG 6,5 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -6788,23 +6683,23 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "DHL.DE",
-   "name": "DHL AG",
-   "market_cap_usd": 70786316206.08,
-   "motivi_no": [
-    "ricavi sotto +8% l'anno in 5 anni",
-    "ricavi in calo in 2 anni su 5",
-    "debito netto oltre 2,5 volte l'utile operativo",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "URI",
    "name": "United Rentals, Inc.",
    "market_cap_usd": 70542188544.0,
    "motivi_no": [
     "debito netto oltre 2,5 volte l'utile operativo"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
+   "ticker": "DHL.DE",
+   "name": "DHL AG",
+   "market_cap_usd": 70201731317.76001,
+   "motivi_no": [
+    "ricavi sotto +8% l'anno in 5 anni",
+    "ricavi in calo in 2 anni su 5",
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5"
    ],
    "esito_eodhd": "ok"
   },
@@ -7021,16 +6916,6 @@
     "debito netto oltre 2,5 volte l'utile operativo",
     "Q1: ROE >= 15% solo in 0 anni su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
-   "ticker": "0388.HK",
-   "name": "Hong Kong Exchanges and Clearing Limited",
-   "market_cap_usd": 57986194079.744,
-   "motivi_no": [
-    "ricavi in calo in 2 anni su 5",
-    "margine operativo dell'ultimo anno sotto la media dei 5 anni"
    ],
    "esito_eodhd": "ok"
   },
@@ -7361,7 +7246,7 @@
   {
    "ticker": "TSCO.L",
    "name": "Tesco PLC",
-   "market_cap_usd": 42040156590.08,
+   "market_cap_usd": 42029027082.24,
    "motivi_no": [
     "ricavi sotto +8% l'anno in 5 anni",
     "debito netto oltre 2,5 volte l'utile operativo",
@@ -7389,6 +7274,17 @@
    "motivi_no": [
     "Q1: ROE >= 15% solo in 3 anni su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
+   "ticker": "RKT.L",
+   "name": "Reckitt Benckiser Group plc",
+   "market_cap_usd": 41017477324.8,
+   "motivi_no": [
+    "ricavi sotto +8% l'anno in 5 anni",
+    "ricavi in calo in 2 anni su 5",
+    "Q2: margine operativo >= 20% solo in 2 anni su 5"
    ],
    "esito_eodhd": "ok"
   },
@@ -7724,7 +7620,7 @@
   {
    "ticker": "ERIC-B.ST",
    "name": "Telefonaktiebolaget LM Ericsson (publ)",
-   "market_cap_usd": 34654227169.28,
+   "market_cap_usd": 34630727434.24,
    "motivi_no": [
     "ricavi sotto +8% l'anno in 5 anni",
     "ricavi in calo in 4 anni su 5",
@@ -7864,18 +7760,6 @@
     "ricavi sotto +8% l'anno in 5 anni",
     "ricavi in calo in 2 anni su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
-   "ticker": "0001.HK",
-   "name": "CK Hutchison Holdings Limited",
-   "market_cap_usd": 31473772003.328,
-   "motivi_no": [
-    "ricavi sotto +8% l'anno in 5 anni",
-    "ricavi in calo in 2 anni su 5",
-    "Q1: ROE >= 15% solo in 0 anni su 5",
-    "Q2: margine operativo >= 20% solo in 3 anni su 5"
    ],
    "esito_eodhd": "ok"
   },
@@ -8169,16 +8053,6 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "9961.HK",
-   "name": "Trip.com Group Limited",
-   "market_cap_usd": 27243566858.24,
-   "motivi_no": [
-    "Q1: ROE >= 15% solo in 1 anno su 5",
-    "Q2: margine operativo >= 20% solo in 3 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "BSP",
    "name": "Bending Spoons S.p.A.",
    "market_cap_usd": 27123324928.0,
@@ -8330,7 +8204,7 @@
   {
    "ticker": "IHG.L",
    "name": "InterContinental Hotels Group PLC",
-   "market_cap_usd": 24867051520.0,
+   "market_cap_usd": 24862556160.0,
    "motivi_no": [
     "5 anni non completi (es. patrimonio negativo)",
     "Q1: ROE >= 15% solo in 0 anni su 5",
@@ -8380,6 +8254,17 @@
    "esito_eodhd": "ok"
   },
   {
+   "ticker": "SGSN.SW",
+   "name": "SGS SA",
+   "market_cap_usd": 23903028203.519997,
+   "motivi_no": [
+    "ricavi sotto +8% l'anno in 5 anni",
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
    "ticker": "GH",
    "name": "Guardant Health, Inc.",
    "market_cap_usd": 23878649856.0,
@@ -8402,16 +8287,6 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "9992.HK",
-   "name": "Pop Mart International Group Limited",
-   "market_cap_usd": 23681690501.12,
-   "motivi_no": [
-    "Q1: ROE >= 15% solo in 2 anni su 5",
-    "Q2: margine operativo >= 20% solo in 3 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "USFD",
    "name": "US Foods Holding Corp.",
    "market_cap_usd": 23635415040.0,
@@ -8430,6 +8305,15 @@
     "ricavi sotto +8% l'anno in 5 anni",
     "Q1: ROE >= 15% solo in 1 anno su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
+   "ticker": "KOF",
+   "name": "Coca-Cola FEMSA, S.A.B. de C.V.",
+   "market_cap_usd": 23594446848.0,
+   "motivi_no": [
+    "PEG 3,1 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -8551,6 +8435,16 @@
    "esito_eodhd": "ok"
   },
   {
+   "ticker": "WWD",
+   "name": "Woodward, Inc.",
+   "market_cap_usd": 22009737216.0,
+   "motivi_no": [
+    "Q1: ROE >= 15% solo in 3 anni su 5",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
    "ticker": "LVS",
    "name": "Las Vegas Sands Corp.",
    "market_cap_usd": 21988642816.0,
@@ -8626,6 +8520,17 @@
    "esito_eodhd": "ok"
   },
   {
+   "ticker": "PKG",
+   "name": "Packaging Corporation of America",
+   "market_cap_usd": 20749256704.0,
+   "motivi_no": [
+    "ricavi sotto +8% l'anno in 5 anni",
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
    "ticker": "WSM",
    "name": "Williams-Sonoma, Inc.",
    "market_cap_usd": 20730261504.0,
@@ -8654,16 +8559,6 @@
     "debito netto oltre 2,5 volte l'utile operativo",
     "Q1: ROE >= 15% solo in 2 anni su 5",
     "Q2: margine lordo sceso di oltre 2 punti in 4 anni"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
-   "ticker": "0175.HK",
-   "name": "Geely Automobile Holdings Limited",
-   "market_cap_usd": 20310514466.816,
-   "motivi_no": [
-    "Q1: ROE >= 15% solo in 2 anni su 5",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5"
    ],
    "esito_eodhd": "ok"
   },
@@ -8728,18 +8623,6 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "0762.HK",
-   "name": "China Unicom (Hong Kong) Limited",
-   "market_cap_usd": 19993957761.024002,
-   "motivi_no": [
-    "ricavi sotto +8% l'anno in 5 anni",
-    "margine operativo dell'ultimo anno sotto la media dei 5 anni",
-    "Q1: ROE >= 15% solo in 0 anni su 5",
-    "Q2: margine operativo >= 20% solo in 3 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "TOST",
    "name": "Toast, Inc.",
    "market_cap_usd": 19968968704.0,
@@ -8757,16 +8640,6 @@
     "ricavi in calo in 2 anni su 5",
     "margine operativo dell'ultimo anno sotto la media dei 5 anni",
     "Q2: margine lordo sceso di oltre 2 punti in 4 anni"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
-   "ticker": "CARL-B.CO",
-   "name": "Carlsberg A/S",
-   "market_cap_usd": 19826141224.96,
-   "motivi_no": [
-    "debito netto oltre 2,5 volte l'utile operativo",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5"
    ],
    "esito_eodhd": "ok"
   },
@@ -8912,6 +8785,15 @@
    "esito_eodhd": "ok"
   },
   {
+   "ticker": "SNA",
+   "name": "Snap-on Incorporated",
+   "market_cap_usd": 18172583936.0,
+   "motivi_no": [
+    "ricavi sotto +8% l'anno in 5 anni"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
    "ticker": "WMG",
    "name": "Warner Music Group Corp.",
    "market_cap_usd": 18126528512.0,
@@ -9045,18 +8927,6 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "0027.HK",
-   "name": "Galaxy Entertainment Group Limited",
-   "market_cap_usd": 17370977402.88,
-   "motivi_no": [
-    "ricavi in calo in 2 anni su 5",
-    "Q1: ROE >= 15% solo in 0 anni su 5",
-    "Q2: margine operativo >= 20% solo in 2 anni su 5",
-    "PEG 21,0 oltre 3"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "SOFI",
    "name": "SoFi Technologies, Inc.",
    "market_cap_usd": 17339146240.0,
@@ -9128,6 +8998,19 @@
    "motivi_no": [
     "ricavi sotto +8% l'anno in 5 anni",
     "debito netto oltre 2,5 volte l'utile operativo",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
+   "ticker": "CON.DE",
+   "name": "Continental Aktiengesellschaft",
+   "market_cap_usd": 17004028723.2,
+   "motivi_no": [
+    "ricavi sotto +8% l'anno in 5 anni",
+    "ricavi in calo in 2 anni su 5",
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "Q1: ROE >= 15% solo in 0 anni su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
    ],
    "esito_eodhd": "ok"
@@ -9256,18 +9139,6 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "2057.HK",
-   "name": "ZTO Express (Cayman) Inc.",
-   "market_cap_usd": 15849032253.44,
-   "motivi_no": [
-    "margine operativo dell'ultimo anno sotto la media dei 5 anni",
-    "Q1: ROE >= 15% solo in 0 anni su 5",
-    "Q2: margine operativo >= 20% solo in 2 anni su 5",
-    "PEG 3,6 oltre 3"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "COLO-B.CO",
    "name": "Coloplast A/S",
    "market_cap_usd": 15767319265.279999,
@@ -9325,10 +9196,10 @@
   {
    "ticker": "EVO.ST",
    "name": "Evolution AB (publ)",
-   "market_cap_usd": 15381455994.880001,
+   "market_cap_usd": 15348927119.36,
    "motivi_no": [
     "margine operativo dell'ultimo anno sotto la media dei 5 anni",
-    "PEG 4,9 oltre 3"
+    "PEG 4,8 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -9411,17 +9282,6 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "1929.HK",
-   "name": "Chow Tai Fook Jewellery Group Limited",
-   "market_cap_usd": 14864220160.0,
-   "motivi_no": [
-    "ricavi sotto +8% l'anno in 5 anni",
-    "ricavi in calo in 2 anni su 5",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "TIGO",
    "name": "Millicom International Cellular S.A.",
    "market_cap_usd": 14854074368.0,
@@ -9462,17 +9322,6 @@
     "debito netto oltre 2,5 volte l'utile operativo",
     "Q1: ROE >= 15% solo in 0 anni su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
-   "ticker": "1177.HK",
-   "name": "Sino Biopharmaceutical Limited",
-   "market_cap_usd": 14330081837.056,
-   "motivi_no": [
-    "ricavi sotto +8% l'anno in 5 anni",
-    "Q1: ROE >= 15% solo in 1 anno su 5",
-    "PEG 28,0 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -9626,7 +9475,7 @@
     "ricavi sotto +8% l'anno in 5 anni",
     "ricavi in calo in 2 anni su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5",
-    "PEG 6,2 oltre 3"
+    "PEG 6,1 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -9635,7 +9484,7 @@
    "name": "Manhattan Associates, Inc.",
    "market_cap_usd": 13427974144.0,
    "motivi_no": [
-    "PEG 7,5 oltre 3"
+    "PEG 8,0 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -9728,7 +9577,7 @@
    "motivi_no": [
     "ricavi sotto +8% l'anno in 5 anni",
     "ricavi in calo in 3 anni su 5",
-    "PEG 8,8 oltre 3"
+    "PEG 8,9 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -9873,7 +9722,7 @@
    "motivi_no": [
     "ricavi sotto +8% l'anno in 5 anni",
     "Q2: margine operativo >= 20% solo in 0 anni su 5",
-    "PEG 4,1 oltre 3"
+    "PEG 4,0 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -9881,16 +9730,6 @@
    "ticker": "NYT",
    "name": "The New York Times Company",
    "market_cap_usd": 12651711488.0,
-   "motivi_no": [
-    "Q1: ROE >= 15% solo in 2 anni su 5",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
-   "ticker": "1024.HK",
-   "name": "Kuaishou Technology",
-   "market_cap_usd": 12633454411.776001,
    "motivi_no": [
     "Q1: ROE >= 15% solo in 2 anni su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
@@ -9965,20 +9804,6 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "1093.HK",
-   "name": "CSPC Pharmaceutical Group Limited",
-   "market_cap_usd": 12212044300.288,
-   "motivi_no": [
-    "ricavi sotto +8% l'anno in 5 anni",
-    "ricavi in calo in 3 anni su 5",
-    "margine operativo dell'ultimo anno sotto la media dei 5 anni",
-    "Q1: ROE >= 15% solo in 3 anni su 5",
-    "Q2: margine operativo >= 20% solo in 3 anni su 5",
-    "PEG 5,2 oltre 3"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "LII",
    "name": "Lennox International Inc.",
    "market_cap_usd": 12198042624.0,
@@ -10034,6 +9859,26 @@
    "esito_eodhd": "ok"
   },
   {
+   "ticker": "WSE",
+   "name": "Wise Group plc",
+   "market_cap_usd": 11989684224.0,
+   "motivi_no": [
+    "PEG 3,2 oltre 3"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
+   "ticker": "FGR.PA",
+   "name": "Eiffage SA",
+   "market_cap_usd": 11981087170.560001,
+   "motivi_no": [
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "Q1: ROE >= 15% solo in 2 anni su 5",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
    "ticker": "GDDY",
    "name": "GoDaddy Inc.",
    "market_cap_usd": 11968245760.0,
@@ -10052,17 +9897,6 @@
     "debito netto oltre 2,5 volte l'utile operativo",
     "margine operativo dell'ultimo anno sotto la media dei 5 anni",
     "Q1: ROE >= 15% solo in 1 anno su 5",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
-   "ticker": "FGR.PA",
-   "name": "Eiffage SA",
-   "market_cap_usd": 11878395863.04,
-   "motivi_no": [
-    "debito netto oltre 2,5 volte l'utile operativo",
-    "Q1: ROE >= 15% solo in 2 anni su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
    ],
    "esito_eodhd": "ok"
@@ -10103,7 +9937,7 @@
    "name": "Texas Roadhouse, Inc.",
    "market_cap_usd": 11680661504.0,
    "motivi_no": [
-    "PEG 3,2 oltre 3"
+    "PEG 3,1 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -10153,6 +9987,17 @@
    "esito_eodhd": "ok"
   },
   {
+   "ticker": "UHS",
+   "name": "Universal Health Services, Inc.",
+   "market_cap_usd": 11418001408.0,
+   "motivi_no": [
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "Q1: ROE >= 15% solo in 3 anni su 5",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
    "ticker": "GGG",
    "name": "Graco Inc.",
    "market_cap_usd": 11405880320.0,
@@ -10168,18 +10013,6 @@
    "motivi_no": [
     "debito netto oltre 2,5 volte l'utile operativo",
     "Q1: ROE >= 15% solo in 0 anni su 5",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
-   "ticker": "0288.HK",
-   "name": "WH Group Limited",
-   "market_cap_usd": 11372706398.208,
-   "motivi_no": [
-    "ricavi sotto +8% l'anno in 5 anni",
-    "ricavi in calo in 2 anni su 5",
-    "Q1: ROE >= 15% solo in 1 anno su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
    ],
    "esito_eodhd": "ok"
@@ -10644,17 +10477,6 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "0322.HK",
-   "name": "Tingyi (Cayman Islands) Holding Corp.",
-   "market_cap_usd": 9662029103.104,
-   "motivi_no": [
-    "ricavi sotto +8% l'anno in 5 anni",
-    "ricavi in calo in 2 anni su 5",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
    "ticker": "ONON",
    "name": "On Holding AG",
    "market_cap_usd": 9584132096.0,
@@ -10722,18 +10544,6 @@
    "market_cap_usd": 9237500928.0,
    "motivi_no": [
     "Q1: ROE >= 15% solo in 0 anni su 5",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
-   "ticker": "2382.HK",
-   "name": "Sunny Optical Technology (Group) Company Limited",
-   "market_cap_usd": 9191499497.472,
-   "motivi_no": [
-    "ricavi sotto +8% l'anno in 5 anni",
-    "ricavi in calo in 3 anni su 5",
-    "Q1: ROE >= 15% solo in 2 anni su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
    ],
    "esito_eodhd": "ok"
@@ -11200,6 +11010,16 @@
    "esito_eodhd": "ok"
   },
   {
+   "ticker": "ZWS",
+   "name": "Zurn Elkay Water Solutions Corporation",
+   "market_cap_usd": 7640502784.0,
+   "motivi_no": [
+    "Q1: ROE >= 15% solo in 1 anno su 5",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
    "ticker": "BB",
    "name": "BlackBerry Limited",
    "market_cap_usd": 7627328512.0,
@@ -11333,18 +11153,6 @@
     "ricavi sotto +8% l'anno in 5 anni",
     "Q1: ROE >= 15% solo in 3 anni su 5",
     "Q2: margine operativo >= 20% solo in 2 anni su 5"
-   ],
-   "esito_eodhd": "ok"
-  },
-  {
-   "ticker": "6862.HK",
-   "name": "Haidilao International Holding Ltd.",
-   "market_cap_usd": 7319993712.64,
-   "motivi_no": [
-    "ricavi in calo in 2 anni su 5",
-    "margine operativo dell'ultimo anno sotto la media dei 5 anni",
-    "Q2: margine operativo >= 20% solo in 1 anno su 5",
-    "PEG 6,3 oltre 3"
    ],
    "esito_eodhd": "ok"
   },
@@ -11562,9 +11370,20 @@
    "esito_eodhd": "ok"
   },
   {
+   "ticker": "SALM.OL",
+   "name": "SalMar ASA",
+   "market_cap_usd": 6946623586.304,
+   "motivi_no": [
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "margine operativo dell'ultimo anno sotto la media dei 5 anni",
+    "Q2: margine operativo >= 20% solo in 3 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
    "ticker": "AKER.OL",
    "name": "Aker ASA",
-   "market_cap_usd": 6891156176.896,
+   "market_cap_usd": 6943619481.599999,
    "motivi_no": [
     "debito netto oltre 2,5 volte l'utile operativo",
     "Q1: ROE >= 15% solo in 1 anno su 5",
@@ -11668,14 +11487,16 @@
    "esito_eodhd": "ok"
   },
   {
-   "ticker": "TKA.VI",
-   "name": "Telekom Austria AG",
-   "market_cap_usd": 6526626140.160001,
+   "ticker": "TFX",
+   "name": "Teleflex Incorporated",
+   "market_cap_usd": 6527450112.0,
    "motivi_no": [
     "ricavi sotto +8% l'anno in 5 anni",
-    "Q1: ROE >= 15% solo in 1 anno su 5",
-    "Q2: margine operativo >= 20% solo in 0 anni su 5",
-    "PEG 5,7 oltre 3"
+    "ricavi in calo in 2 anni su 5",
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "margine operativo dell'ultimo anno sotto la media dei 5 anni",
+    "Q1: ROE >= 15% solo in 0 anni su 5",
+    "Q2: margine operativo >= 20% solo in 1 anno su 5"
    ],
    "esito_eodhd": "ok"
   },
@@ -11805,6 +11626,18 @@
    "motivi_no": [
     "ricavi in calo in 3 anni su 5",
     "Q1: ROE >= 15% solo in 0 anni su 5",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
+   "ticker": "PI",
+   "name": "Impinj, Inc.",
+   "market_cap_usd": 6245362176.0,
+   "motivi_no": [
+    "5 anni non completi (es. patrimonio negativo)",
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "Q1: ROE >= 15% solo in 1 anno su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
    ],
    "esito_eodhd": "ok"
@@ -11948,6 +11781,19 @@
    "motivi_no": [
     "Q1: ROE >= 15% solo in 0 anni su 5",
     "Q2: margine operativo >= 20% solo in 0 anni su 5"
+   ],
+   "esito_eodhd": "ok"
+  },
+  {
+   "ticker": "VNT",
+   "name": "Vontier Corporation",
+   "market_cap_usd": 5868431872.0,
+   "motivi_no": [
+    "ricavi sotto +8% l'anno in 5 anni",
+    "ricavi in calo in 2 anni su 5",
+    "debito netto oltre 2,5 volte l'utile operativo",
+    "Q2: margine operativo >= 20% solo in 0 anni su 5",
+    "PEG 4,2 oltre 3"
    ],
    "esito_eodhd": "ok"
   },

@@ -1,8 +1,8 @@
-# Temi strutturali — 2026-12-25
+# Temi strutturali — 2026-12-26
 
 > ⚠️ **Non testato.** Monitor: nessun vantaggio dimostrato; solo etichetta. La lista curata non si può provare sul passato senza il senno di poi; le industrie intere (uranio, rinnovabili, solare, rame...) nel 2012-26 sono andate in media peggio del mercato, con fiammate brevi. Per esporsi a un tema è meglio un ETF di settore, con una quota piccola e fissa.
 
-Seguiti: 139 | Verdi: **15** | Nuovi verdi: AYI | Persi: —
+Seguiti: 139 | Verdi: **15** | Nuovi verdi: — | Persi: —
 
 ## Nucleare, SMR e uranio
 
@@ -45,7 +45,6 @@ Seguiti: 139 | Verdi: **15** | Nuovi verdi: AYI | Persi: —
 | 🟢 | FORTUM.HE · | Fortum Oyj | crescita | 3 | 20% | 88% | — |
 | 🟢 | ENRGY.BR · | EnergyVision NV | crescita | 3 | 35% | 87% | — |
 | 🟢 | MRN.PA · | Mersen S.A. | stabile | 2 | 0% | 90% | — |
-| 🟡 | 0006.HK · | Power Assets Holdings Limite | stabile | 6 | -15% | 95% | ricavi -15% |
 | 🟡 | RNW · | ReNew Energy Global Plc | crescita | 6 | 28% | 100% | debito netto/EBITDA 7.6x |
 | 🟡 | ATYM.L · | Atalaya Mining Copper, S.A. | crescita | 6 | 76% | 66% | — |
 | 🟡 | 6501.T | Hitachi, Ltd. | stabile | 5 | 15% | 98% | utili -18% |
@@ -56,18 +55,18 @@ Seguiti: 139 | Verdi: **15** | Nuovi verdi: AYI | Persi: —
 | 🟡 | LR.PA · | Legrand SA | crescita | 5 | 33% | 83% | — |
 | 🟡 | EME | EMCOR Group, Inc. | crescita | 5 | 29% | 72% | — |
 | 🟡 | TECK · | Teck Resources Limited | crescita | 5 | 33% | 67% | — |
-| 🟡 | OEWA.DE · | VERBUND AG | stabile | 5 | 7% | 90% | utili -59% |
 | 🟡 | AEIS · | Advanced Energy Industries,  | crescita | 5 | 50% | 55% | — |
 | 🟡 | POWL · | Powell Industries, Inc. | crescita | 5 | 33% | 51% | — |
 | 🟡 | CNTL.SW · | Centiel AG | crescita | 5 | 37% | 66% | — |
 | 🟡 | ORSTED.CO · | Ørsted A/S | crescita | 4 | 73% | 91% | diluizione 20%/anno |
 | 🟡 | SU.PA | Schneider Electric S.E. | stabile | 4 | 10% | 76% | — |
-| 🟡 | 0836.HK · | China Resources Power Holdin | stabile | 4 | 9% | 91% | utili -16% |
 | 🟡 | AEP | American Electric Power Comp | stabile | 4 | 14% | 90% | — |
 | 🟡 | ANTO.L · | Antofagasta plc | crescita | 4 | 18% | 65% | — |
+| 🟡 | VER.VI · | VERBUND AG | stabile | 4 | 7% | 89% | utili -59% |
 | 🟡 | NRG · | NRG Energy, Inc. | crescita | 4 | 24% | 58% | — |
 | 🟡 | NVT | nVent Electric plc | crescita | 4 | 44% | 66% | — |
 | 🟡 | MWH · | SOLV Energy, Inc. | crescita | 4 | 65% | 61% | — |
+| 🟡 | KEN · | Kenon Holdings Ltd. | crescita | 4 | 117% | 74% | — |
 | 🟡 | ERG.MI · | ERG S.p.A. | stabile | 4 | 1% | 93% | utili -7% |
 | 🟡 | DRX.L · | Drax Group plc | stabile | 4 | -6% | 91% | ricavi -6%; utili -20% |
 | 🟡 | ERO · | Ero Copper Corp. | crescita | 4 | 96% | 49% | — |
@@ -110,6 +109,7 @@ Seguiti: 139 | Verdi: **15** | Nuovi verdi: AYI | Persi: —
 | 🟡 | FAC · | Factorial Energy Inc. | pre-ricavi | 2 | n/d | 16% | — |
 | 🟡 | BLDP · | Ballard Power Systems Inc. | stabile | 2 | -31% | 17% | ricavi -31% |
 | 🟡 | BE · | Bloom Energy Corporation | crescita | 1 | 138% | 60% | — |
+| 🟡 | NKT.CO · | NKT A/S | stabile | 1 | 3% | 69% | — |
 | 🟡 | CENER.BR · | Cenergy Holdings SA | crescita | 1 | 20% | 78% | — |
 | 🟡 | NEX.PA | Nexans S.A. | crescita | 1 | 19% | 61% | — |
 | 🟡 | DNR.MI · | Industrie De Nora S.p.A. | stabile | 1 | 4% | 76% | — |
